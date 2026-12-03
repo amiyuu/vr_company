@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VR COMPANY</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <div id="app"></div>
+    <div id="overlay">
+      <div class="panel">
+        <h1>VR COMPANY</h1>
+        <div class="difficulty-select">
+          <div class="difficulty-title">難易度</div>
+          <div class="difficulty-buttons"></div>
+          <p class="difficulty-description"></p>
+        </div>
+        <p>クリックしてオフィスに入る</p>
+        <ul>
+          <li><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 移動</li>
+          <li><kbd>Shift</kbd> ダッシュ　<kbd>Space</kbd> ジャンプ</li>
+          <li>マウス 視点操作</li>
+          <li><kbd>E</kbd> NPCに話しかける　<kbd>N</kbd> 業務ノート</li>
+          <li><kbd>Esc</kbd> 一時停止</li>
+        </ul>
+      </div>
+    </div>
+    <div id="objective">
+      <div class="objective-phase"></div>
+      <div class="objective-text"></div>
+      <div class="objective-progress hidden"></div>
+      <div class="objective-status">
+        <div class="status-schedule"></div>
+        <div class="status-budget"></div>
+        <div class="status-hidden hidden"></div>
+      </div>
+    </div>
+    <div id="crosshair"></div>
+    <div id="talk-prompt" class="hidden"></div>
+    <div id="dialogue" class="hidden">
+      <div class="dialogue-header">
+        <span class="dialogue-name"></span>
+        <span class="dialogue-role"></span>
+        <button class="dialogue-notebook" type="button" title="業務ノートを開く">📒 業務ノート</button>
+        <button class="dialogue-close" type="button" title="閉じる (Esc)">×</button>
+      </div>
+      <div class="dialogue-meeting hidden"></div>
+      <p class="dialogue-text"></p>
+      <div class="dialogue-log"></div>
+      <div class="dialogue-controls">
+        <button class="dialogue-back" type="button">◀ 戻る</button>
+        <button class="dialogue-next" type="button">次へ ▶</button>
+      </div>
+      <div class="dialogue-actions hidden">
+        <button class="dialogue-consult" type="button">📋 進捗を報告・相談する</button>
+        <button class="dialogue-decide hidden" type="button">🧭 判断1を決める</button>
+      </div>
+      <div class="dialogue-input">
+        <input type="text" maxlength="500" placeholder="質問や発言を入力…" />
+        <button class="dialogue-send" type="button">送信</button>
+      </div>
+      <div class="dialogue-hint"></div>
+    </div>
+    <aside id="notebook" class="hidden">
+      <div class="notebook-header">
+        <h2>📒 業務ノート</h2>
+        <button class="notebook-close" type="button" title="閉じる (Esc)">×</button>
+      </div>
+      <nav class="notebook-tabs">
+        <button type="button" data-tab="records">記録</button>
+        <button type="button" data-tab="history">会話履歴</button>
+        <button type="button" data-tab="memo">メモ</button>
+      </nav>
+      <section class="notebook-panel" data-panel="records">
+        <div class="records-header">
+          <p class="records-summary"></p>
+          <button class="records-add" type="button">＋ 記録を追加</button>
+        </div>
+        <div class="records-list"></div>
+      </section>
+      <section class="notebook-panel" data-panel="history">
+        <div class="history-npcs"></div>
+        <div class="history-log"></div>
+      </section>
+      <section class="notebook-panel" data-panel="memo">
+        <textarea class="memo-text" placeholder="気づいたこと、次に聞きたいこと、要件のアイデアなどを自由にメモできます（自動保存）"></textarea>
+        <div class="memo-status"></div>
+      </section>
+      <div class="notebook-footer">
+        <span class="difficulty-label"></span>
+        <label><input class="hint-toggle" type="checkbox" /> ヒントを表示</label>
+        <button class="notebook-export" type="button" title="自分の行動の記録をファイルに保存します（提出・研究用）">📥 行動ログを保存</button>
+        <button class="notebook-reset" type="button">データをリセット</button>
+        <button class="notebook-debug-jump hidden" type="button" title="?debug のときだけ表示（開発・確認用）">🛠 判断1の場面へ</button>
+      </div>
+      <div class="notebook-footnote">N / Esc で閉じる</div>
+    </aside>
+    <div id="record-form" class="hidden">
+      <div class="record-form-panel">
+        <h3>📌 情報を記録する</h3>
+        <blockquote class="record-source"></blockquote>
+        <label class="record-item-row">
+          <span>項目</span>
+          <select class="record-item"></select>
+        </label>
+        <label class="record-heading-row">
+          <span>見出し</span>
+          <input class="record-heading" type="text" maxlength="40" list="record-heading-list" placeholder="例：予算、利用者 など（自分で考えて付ける）" />
+          <datalist id="record-heading-list"></datalist>
+        </label>
+        <label>
+          <span>内容（要点をまとめましょう）</span>
+          <textarea class="record-summary" rows="4" maxlength="400"></textarea>
+        </label>
+        <div class="record-error"></div>
+        <div class="record-actions">
+          <span class="record-shortcut">⌘/Ctrl + Enter で保存</span>
+          <button class="record-cancel" type="button">キャンセル</button>
+          <button class="record-save" type="button">記録する</button>
+        </div>
+      </div>
+    </div>
+    <div id="decision" class="hidden">
+      <div class="decision-panel">
+        <h3 class="decision-title"></h3>
+        <p class="decision-lead"></p>
+        <p class="decision-fixed"></p>
+        <div class="decision-questions"></div>
+        <div class="decision-preview"></div>
+        <label class="decision-reason-row">
+          <span>理由（なぜこの案にしたのか。誰の、何を優先したのか）</span>
+          <textarea class="decision-reason" rows="3" maxlength="600"></textarea>
+        </label>
+        <div class="decision-error"></div>
+        <div class="decision-actions">
+          <span class="decision-note">決めた内容は、あとから変えられません</span>
+          <button class="decision-cancel" type="button">あとで決める</button>
+          <button class="decision-submit" type="button">この案で決める</button>
+        </div>
+      </div>
+    </div>
+    <div id="reqdoc" class="hidden">
+      <div class="decision-panel reqdoc-panel">
+        <h3 class="decision-title">📄 要件定義書：卒業生の論文アーカイブ検索システム</h3>
+        <p class="decision-lead">ヒアリングと判断の内容をもとにまとめましょう。要件一覧の「今回の扱い」とスケジュールは、判断の内容から作った下書きです。書きかけの内容は残るので、「あとで書く」で閉じて業務ノートを見直してもかまいません。</p>
+        <label class="decision-reason-row">
+          <span class="reqdoc-purpose-label"></span>
+          <textarea class="decision-reason reqdoc-purpose" rows="2" maxlength="400"></textarea>
+        </label>
+        <label class="decision-reason-row">
+          <span class="reqdoc-users-label"></span>
+          <input class="decision-reason reqdoc-users" type="text" maxlength="200" />
+        </label>
+        <h4 class="reqdoc-heading">要件一覧</h4>
+        <table class="reqdoc-table">
+          <thead>
+            <tr><th>要件</th><th>今回の扱い</th><th>優先度</th><th>根拠・メモ（任意）</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+        <h4 class="reqdoc-heading">スケジュール</h4>
+        <div class="reqdoc-gantt"></div>
+        <label class="decision-reason-row">
+          <span class="reqdoc-risks-label"></span>
+          <textarea class="decision-reason reqdoc-risks" rows="2" maxlength="400"></textarea>
+        </label>
+        <div class="decision-error reqdoc-error"></div>
+        <div class="decision-actions">
+          <span class="decision-note">提出した内容は、あとから変えられません</span>
+          <button class="decision-cancel reqdoc-cancel" type="button">あとで書く</button>
+          <button class="decision-submit reqdoc-submit" type="button">佐藤部長に提出する</button>
+        </div>
+      </div>
+    </div>
+    <div id="ending" class="hidden">
+      <div class="ending-panel">
+        <h3 class="ending-title"></h3>
+        <p class="ending-message"></p>
+        <h4>あなたの進め方</h4>
+        <div class="ending-path"></div>
+        <h4>プロジェクトの状態</h4>
+        <div class="ending-state"></div>
+        <section class="ending-reflection">
+          <h4>振り返り：別の道を選んでいたら</h4>
+          <p class="reflection-point"></p>
+          <div class="reflection-tree"></div>
+          <p class="reflection-foot">※ ほかの分岐は実際と同じだったとして、プログラムで計算した結果です</p>
+        </section>
+        <div class="ending-actions">
+          <span class="ending-note">行動ログを保存して、提出に使えます</span>
+          <button class="ending-export" type="button">📥 行動ログを保存</button>
+          <button class="ending-close" type="button">閉じる</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

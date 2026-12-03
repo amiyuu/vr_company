@@ -1,0 +1,37 @@
+{
+  "format": "vr-company-log",
+  "version": 1,
+  "scenarioId": "thesis-archive",
+  "exportedAt": "2026-12-02T20:54:59.728Z",
+  "settings": {
+    "difficulty": "normal",
+    "hintsEnabled": true
+  },
+  "summary": {
+    "attempts": 1,
+    "currentPhase": {
+      "id": "orientation",
+      "title": "入社・業務説明"
+    },
+    "firstEventAt": "2026-12-02T20:54:53.663Z",
+    "eventCount": 1,
+    "playerMessages": 0,
+    "records": 0,
+    "reports": 0
+  },
+  "state": {
+    "phaseHistory": [],
+    "records": [],
+    "memo": ""
+  },
+  "events": [
+    {
+      "t": 1796244893663,
+      "attempt": 1,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "vr-company",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently -k -n web,server -c cyan,magenta \"vite\" \"npm:server\"",
+    "dev:gemini": "ENV_FILE=.env.gemini npm run dev",
+    "dev:web": "vite",
+    "server": "node --watch server/index.ts",
+    "eval": "node server/eval/npcEval.ts",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/three": "^0.170.0",
+    "concurrently": "^10.0.7",
+    "typescript": "^5.6.0",
+    "vite": "^6.0.0"
+  }
+}
