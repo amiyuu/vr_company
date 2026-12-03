@@ -7,6 +7,8 @@ import { PHASES, type Phase } from "../data/scenario";
 import { DECISIONS } from "../data/decisions";
 import { CONFIDENTIAL_TROUBLE } from "../data/troubles";
 import { finalizeEnding } from "./endings";
+import { MEETING_MANAGER_LINES } from "../data/jointMeeting";
+import { needsJointMeeting } from "./jointMeeting";
 import { daysLeftToLaunch, launchDateLabel } from "../data/projectState";
 import type { GameStore } from "../state/gameStore";
 
@@ -117,13 +119,17 @@ export function onDecisionMade(store: GameStore, decisionId: string): ReportResu
  * 要件定義書を提出したとき：結末を判定する。
  * @returns 部長の返答（受け取りの一言＋結末のひとこと）
  */
+/** 要件定義書を提出したとき：結末はまだ出さず、合同会議へ案内する（6e） */
 export function onRequirementsDocSubmitted(store: GameStore): ReportResult {
   store.countReport();
-  return {
-    message: `受け取りました。${finalizeEnding(store)}`,
-    advancedTo: [],
-    showEnding: true,
-  };
+  return { message: MEETING_MANAGER_LINES.received, advancedTo: [] };
+}
+
+/** 合同会議を終えたとき：結末を判定して記録する（会議の内容は結末を変えない） */
+export function onJointMeetingFinished(store: GameStore): string {
+  const message = finalizeEnding(store);
+  store.finishJointMeeting();
+  return message;
 }
 
 /**
@@ -258,6 +264,8 @@ export function reportToManager(store: GameStore): ReportResult {
         advancedTo,
       };
     }
+    // 要件定義書は出したが、合同会議をまだ終えていない
+    if (needsJointMeeting(store)) return { message: MEETING_MANAGER_LINES.reminder, advancedTo };
     store.countReport();
     return { message: finalizeEnding(store), advancedTo, showEnding: true };
   }

@@ -71,6 +71,13 @@ export type LogEventBody =
   /** 成果物を提出した（6d） */
   | { type: "deliverable"; deliverableId: string; content: RequirementsDocRecord }
   | { type: "deliverable_open"; deliverableId: string }
+  /** 合同会議（6e）：始めた・指摘・回答・受け止め・終わり */
+  | { type: "joint_meeting_start"; points: { npcId: string; pointId: string }[] }
+  | { type: "joint_meeting_comment"; npcId: string; pointId: string; text: string; fallback: boolean }
+  | { type: "joint_meeting_answer"; npcId: string; text: string }
+  | { type: "joint_meeting_answer_rejected"; npcId: string; text: string; problem: string }
+  | { type: "joint_meeting_reaction"; npcId: string; text: string; fallback: boolean }
+  | { type: "joint_meeting_end" }
   /** 判断の理由が文章になっていなくて、はじいたもの（6c） */
   | { type: "reason_rejected"; decisionId: string; reason: string; problem: string }
   | { type: "reset" }
@@ -152,6 +159,8 @@ interface SaveData {
   decisions: Record<string, DecisionRecord>;
   /** 成果物：要件定義書（下書き・提出） */
   requirementsDoc: RequirementsDocRecord | null;
+  /** 合同会議（始めていなければ null） */
+  jointMeeting: JointMeetingRecord | null;
   /** 行動によって分かれた分岐（分岐の id → 値。例：confidential → "rework"） */
   branches: Record<string, string>;
   /** 最初の判断の直前の状態（反実仮想の計算の出発点） */
@@ -184,6 +193,27 @@ export interface RequirementsDocRecord {
   submittedAt?: number;
 }
 
+/** 合同会議の1人分のやり取り */
+export interface JointMeetingTurn {
+  npcId: string;
+  /** プログラムが選んだ指摘（src/data/jointMeeting.ts） */
+  pointId: string;
+  /** 指摘の中身（プログラムの文） */
+  point: string;
+  /** NPCの指摘（AIが言い換えたもの） */
+  comment?: string;
+  /** プレーヤーの回答 */
+  answer?: string;
+  /** NPCの受け止め */
+  reaction?: string;
+}
+
+export interface JointMeetingRecord {
+  turns: JointMeetingTurn[];
+  startedAt: number;
+  finishedAt?: number;
+}
+
 export interface DecisionRecord {
   choices: Record<string, string>;
   reason: string;
@@ -213,6 +243,7 @@ const emptyData = (settings?: Settings): SaveData => ({
   decisionBaseline: null,
   ending: null,
   requirementsDoc: null,
+  jointMeeting: null,
 });
 
 /**
@@ -365,6 +396,39 @@ export class GameStore {
     const record = { ...structuredClone(doc), submittedAt: Date.now() };
     this.data.requirementsDoc = record;
     this.logEvent({ type: "deliverable", deliverableId: "requirementsDoc", content: record });
+    this.commit();
+  }
+
+  // --- 合同会議 ---
+
+  getJointMeeting(): Readonly<JointMeetingRecord> | null {
+    return this.data.jointMeeting;
+  }
+
+  /** 会議を始める（指摘は始めた時点で決めて保存する。途中で閉じても同じ指摘で続ける） */
+  startJointMeeting(turns: JointMeetingTurn[]) {
+    if (this.data.jointMeeting) return;
+    this.data.jointMeeting = { turns: structuredClone(turns), startedAt: Date.now() };
+    this.logEvent({
+      type: "joint_meeting_start",
+      points: turns.map((t) => ({ npcId: t.npcId, pointId: t.pointId })),
+    });
+    this.commit();
+  }
+
+  /** 1人分のやり取りを更新する（指摘・回答・受け止め） */
+  updateJointMeetingTurn(index: number, patch: Pick<JointMeetingTurn, "comment" | "answer" | "reaction">) {
+    const turn = this.data.jointMeeting?.turns[index];
+    if (!turn || this.data.jointMeeting?.finishedAt) return;
+    Object.assign(turn, patch);
+    this.commit();
+  }
+
+  finishJointMeeting() {
+    const meeting = this.data.jointMeeting;
+    if (!meeting || meeting.finishedAt) return;
+    meeting.finishedAt = Date.now();
+    this.logEvent({ type: "joint_meeting_end" });
     this.commit();
   }
 
@@ -637,6 +701,7 @@ export class GameStore {
           decisionBaseline: parsed.decisionBaseline ?? null,
           ending: parsed.ending ?? null,
           requirementsDoc: parsed.requirementsDoc ?? null,
+          jointMeeting: parsed.jointMeeting ?? null,
         };
       }
     } catch (err) {

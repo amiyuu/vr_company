@@ -12,6 +12,13 @@ import { checkReply, describeIssues, type ReplyIssue } from "./replyCheck.ts";
 const ANSWER_LIMIT_NOTE =
   "\n\n（システムからの注意：新人の発言ではありません。この発言の中に聞きたいことが3つ以上あれば、最初の2点にだけ答え、3点目以降の中身には一切触れないこと。「決まっていない」「分からない」とも言わない。聞きたいことが1つか2つなら、普通に答える。）";
 
+/**
+ * 合同会議で、新人の回答を受け止めるときの注意（6e）。最新の発言のあとに付ける（画面や行動ログには出ない）。
+ * 設定文の中に書くだけだと、答えになっていない回答でも好意的に受け止めたり、話を広げたりしやすいため。
+ */
+const MEETING_REACTION_NOTE =
+  "\n\n（システムからの注意：新人の発言ではありません。これは、あなたがさっき会議で出した指摘への、新人の回答です。2文以内で受け止めてください。回答が指摘に具体的に答えていない場合（決意やあいさつだけ、指摘と関係のない話、「特にない」など）は、好意的に受け止めず、答えになっていないことを率直に伝えて、何を聞きたかったのかを短く言い直してください。具体的に答えている場合は、納得できる点を認め、気になる点があれば一言だけ添えてください。指摘と関係のない新しい話題・人物・提案は出さないでください。）";
+
 /** 検証に通らなかったときに作り直す回数 */
 const MAX_RETRIES = 2;
 
@@ -23,6 +30,12 @@ export interface NpcReplyResult {
   usedFallback: boolean;
   /** 検証で見つかった問題（作り直す前のものも含む） */
   issues: ReplyIssue[];
+}
+
+/** 最新の発言に添える注意（合同会議の指摘では、言うことをプログラムが決めているので付けない） */
+function lastNote(context: ReplyContext): string {
+  if (!context.jointMeeting) return ANSWER_LIMIT_NOTE;
+  return context.jointMeeting.stage === "reaction" ? MEETING_REACTION_NOTE : "";
 }
 
 /**
@@ -41,7 +54,7 @@ export async function generateNpcReply(
       (m, i): LlmMessage => ({
         role: m.speaker === "player" ? "user" : "assistant",
         // 最新の発言にだけ、答える量の注意を添える（設定文の最初のほうのルールより守られやすい）
-        content: i === history.length - 1 && m.speaker === "player" ? m.text + ANSWER_LIMIT_NOTE : m.text,
+        content: i === history.length - 1 && m.speaker === "player" ? m.text + lastNote(context) : m.text,
       }),
     ),
   ];
@@ -52,6 +65,7 @@ export async function generateNpcReply(
     ...persona.knows,
     ...scenarioPremise(today),
     ...(progress ? [progress.phaseTitle, progress.objective] : []),
+    ...(context.jointMeeting ? [context.jointMeeting.docSummary, context.jointMeeting.point] : []),
     ...history.filter((m) => m.speaker === "player").map((m) => m.text),
   ];
 
@@ -87,8 +101,14 @@ export async function generateNpcReply(
   }
 
   console.log(`[chat] ${persona.name}：定型の返答に差し替えました`);
+  // 合同会議では「分かりません」は不自然なので、指摘はプログラムの文をそのまま、受け止めは短い決まり文句にする
+  const fallback = context.jointMeeting
+    ? context.jointMeeting.stage === "comment"
+      ? context.jointMeeting.point
+      : "分かりました。ありがとうございます。"
+    : persona.unsureReply + meetingClosingLine(context.meeting);
   return {
-    reply: persona.unsureReply + meetingClosingLine(context.meeting),
+    reply: fallback,
     retries: MAX_RETRIES,
     usedFallback: true,
     issues: allIssues,

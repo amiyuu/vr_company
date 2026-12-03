@@ -8,7 +8,8 @@ const LOG_FORMAT = "vr-company-log";
 // 4：分岐（trouble の branch・evidence）、state.branches を追加
 // 5：結末（ending）と反実仮想のデータ（state.ending.counterfactuals）、state.decisionBaseline を追加
 // 6：設定に実験のグループ（group・feedback）、理由をはじいた記録（reason_rejected）、成果物（deliverable・state.requirementsDoc）を追加
-const LOG_FORMAT_VERSION = 6;
+// 7：合同会議（joint_meeting_*・state.jointMeeting）を追加
+const LOG_FORMAT_VERSION = 7;
 /** シナリオの識別子（2本目のシナリオを作ったときに見分けるため） */
 const SCENARIO_ID = "thesis-archive";
 
@@ -51,6 +52,8 @@ export function buildLogExport(store: GameStore) {
       ending: store.getEnding(),
       // 成果物：要件定義書（提出前なら下書き）
       requirementsDoc: store.getRequirementsDoc(),
+      // 合同会議（指摘・回答・受け止め）
+      jointMeeting: store.getJointMeeting(),
     },
     events: log,
   };

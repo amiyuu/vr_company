@@ -1,3 +1,4 @@
+import { NPCS } from "../data/npcs";
 import { DIFFICULTIES } from "../data/difficulty";
 import {
   PUBLIC_SCOPE_DECISION,
@@ -110,6 +111,11 @@ export class EndingUI {
     if (doc?.submittedAt) {
       const counts = ["高", "中", "低"].map((p) => `${p}${Object.values(doc.priorities).filter((v) => v === p).length}`);
       items.push(["要件定義書", `提出（優先度：${counts.join("・")}）`]);
+    }
+    const meeting = store.getJointMeeting();
+    if (meeting?.finishedAt) {
+      const names = meeting.turns.map((t) => NPCS.find((n) => n.id === t.npcId)?.callName ?? t.npcId);
+      items.push(["合同会議", `${names.join("・")}の指摘に回答`]);
     }
 
     this.pathEl.replaceChildren(...items.map(([k, v]) => row(k, v)));

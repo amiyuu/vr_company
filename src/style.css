@@ -1373,3 +1373,84 @@ body.notebook-open #dialogue {
   left: auto;
   right: 3px;
 }
+
+/* 合同会議（6e） */
+#jmeeting {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.45);
+  z-index: 11;
+}
+
+.jmeeting-panel {
+  width: min(680px, calc(100% - 32px));
+}
+
+.jmeeting-log {
+  max-height: 46vh;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #f4f5f7;
+}
+
+.jmeeting-line {
+  max-width: 88%;
+  padding: 7px 11px;
+  border-radius: 10px;
+  font-size: 13px;
+  line-height: 1.6;
+  background: #fff;
+  border: 1px solid #e1e4e8;
+}
+
+.jmeeting-speaker {
+  font-size: 11px;
+  font-weight: bold;
+  color: #666;
+  margin-bottom: 2px;
+}
+
+.jmeeting-manager {
+  background: #eef2f7;
+  border-color: #d5dde8;
+}
+
+.jmeeting-player {
+  align-self: flex-end;
+  background: #e8f4ff;
+  border-color: #c8e1f8;
+}
+
+.jmeeting-waiting {
+  color: #888;
+  font-style: italic;
+  background: transparent;
+  border: none;
+}
+
+.jmeeting-input-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+.jmeeting-input-actions button {
+  padding: 6px 14px;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.jmeeting-input-actions button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

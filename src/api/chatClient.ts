@@ -24,7 +24,7 @@ async function postJson<T extends { error?: string }>(
 export async function requestNpcReply(
   npcId: string,
   history: readonly ChatMessage[],
-  context: Pick<ChatRequest, "progress" | "today" | "meeting"> = {},
+  context: Pick<ChatRequest, "progress" | "today" | "meeting" | "jointMeeting"> = {},
 ): Promise<string> {
   const body: ChatRequest = {
     npcId,

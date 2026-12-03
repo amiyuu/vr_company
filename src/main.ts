@@ -1,6 +1,9 @@
 import { REQUIREMENTS_DOC_BUTTON } from "./data/requirementsDoc";
 import { isRequirementsDocSubmitted } from "./game/requirementsDoc";
 import { RequirementsDocUI } from "./ui/requirementsDocUI";
+import { JointMeetingUI } from "./ui/jointMeetingUI";
+import { JOINT_MEETING_BUTTON } from "./data/jointMeeting";
+import { needsJointMeeting } from "./game/jointMeeting";
 import type { RequirementsDocRecord } from "./state/gameStore";
 import { groupFromUrl } from "./data/feedback";
 import * as THREE from "three";
@@ -26,6 +29,7 @@ import {
   onDecisionMade,
   onIntroFinished,
   onRequirementsDocSubmitted,
+  onJointMeetingFinished,
   reportToManager,
 } from "./game/scenario";
 import { DECISIONS, describeChoices, type DecisionChoices } from "./data/decisions";
@@ -101,6 +105,7 @@ recordForm.onSaved = (record) => void detectRecordInfo(record);
 const notebook = new NotebookUI(store, NPCS, INFO_ITEMS, recordForm);
 const decisionUI = new DecisionUI(store);
 const requirementsDocUI = new RequirementsDocUI(store);
+const jointMeetingUI = new JointMeetingUI(store);
 const endingUI = new EndingUI(store, () => downloadLogExport(store));
 const dialogue = new DialogueUI(store, {
   onExchange: (npc, question, reply, replyIndex) =>
@@ -128,11 +133,15 @@ const dialogue = new DialogueUI(store, {
   },
   getPendingDecisionLabel: () =>
     DECISIONS.find((d) => d.id === getPendingDecisionId(store))?.buttonLabel ??
-    (needsRequirementsDoc() ? REQUIREMENTS_DOC_BUTTON : null),
+    (needsRequirementsDoc() ? REQUIREMENTS_DOC_BUTTON : needsJointMeeting(store) ? JOINT_MEETING_BUTTON : null),
   onDecide: (npc) => {
     if (needsRequirementsDoc()) {
       store.logEvent({ type: "deliverable_open", deliverableId: "requirementsDoc" });
       requirementsDocUI.open((doc) => submitRequirementsDoc(npc.id, doc));
+      return;
+    }
+    if (needsJointMeeting(store)) {
+      openJointMeeting(npc.id);
       return;
     }
     const def = DECISIONS.find((d) => d.id === getPendingDecisionId(store));
@@ -257,14 +266,27 @@ function needsRequirementsDoc(): boolean {
   return getCurrentPhase(store).id === "policy" && !isRequirementsDocSubmitted(store) && !store.getEnding();
 }
 
-/** 要件定義書を提出したとき：部長との会話に残し、結末を判定して結末の画面を出す */
+/** 要件定義書を提出したとき：部長との会話に残し、合同会議の画面を出す */
 function submitRequirementsDoc(managerId: string, doc: RequirementsDocRecord) {
   store.submitRequirementsDoc(doc);
   const result = onRequirementsDocSubmitted(store);
   store.addMessage(managerId, { speaker: "player", text: "（要件定義書を提出した）" });
   store.addMessage(managerId, { speaker: "npc", text: result.message });
   store.logEvent({ type: "report", advancedTo: [], message: result.message });
-  if (result.showEnding) window.setTimeout(() => endingUI.open(), 400);
+  window.setTimeout(() => openJointMeeting(managerId), 400);
+}
+
+/** 合同会議（6e）：終わったら結末を判定し、部長との会話にも残す。「結果を見る」で結末の画面を出す */
+function openJointMeeting(managerId: string) {
+  store.logEvent({ type: "deliverable_open", deliverableId: "jointMeeting" });
+  jointMeetingUI.open(
+    () => {
+      const message = onJointMeetingFinished(store);
+      store.addMessage(managerId, { speaker: "player", text: "（合同会議で、関係者に要件定義書を説明した）" });
+      store.addMessage(managerId, { speaker: "npc", text: message });
+    },
+    () => endingUI.open(),
+  );
 }
 
 /** 開発・確認用（?debug）：判断1の場面まで一気に進めるボタン */
@@ -335,7 +357,7 @@ window.addEventListener("keydown", (e) => {
   if (e.repeat || e.isComposing) return;
   const inPanel =
     e.target instanceof HTMLElement &&
-    !!e.target.closest("#notebook, #record-form, #decision, #reqdoc, #ending");
+    !!e.target.closest("#notebook, #record-form, #decision, #reqdoc, #jmeeting, #ending");
 
   // Esc は、記録フォーム → （会話中の）業務ノート の順に閉じる
   if (e.code === "Escape" && recordForm.isOpen) {
@@ -358,6 +380,10 @@ window.addEventListener("keydown", (e) => {
   }
   if (requirementsDocUI.isOpen) {
     if (e.code === "Escape") requirementsDocUI.close();
+    return;
+  }
+  if (jointMeetingUI.isOpen) {
+    if (e.code === "Escape") jointMeetingUI.close();
     return;
   }
 

@@ -5,6 +5,7 @@ import type {
   ChatResponse,
   ExtractRequest,
   ExtractResponse,
+  JointMeetingContext,
   MeetingContext,
 } from "../src/api/chatTypes.ts";
 import { PERSONAS } from "./data/npcPersonas.ts";
@@ -78,6 +79,14 @@ function validMeeting(meeting: unknown): MeetingContext | undefined {
   return { totalMinutes: m.totalMinutes, minutesLeft: m.minutesLeft, byMail: m.byMail };
 }
 
+function validJointMeeting(value: unknown): JointMeetingContext | undefined {
+  const j = value as Partial<JointMeetingContext> | undefined;
+  if ((j?.stage !== "comment" && j?.stage !== "reaction") || typeof j.docSummary !== "string" || typeof j.point !== "string") {
+    return undefined;
+  }
+  return { stage: j.stage, docSummary: j.docSummary.slice(0, 1500), point: j.point.slice(0, 300) };
+}
+
 async function handleChat(req: IncomingMessage, res: ServerResponse) {
   let body: unknown;
   try {
@@ -102,6 +111,7 @@ async function handleChat(req: IncomingMessage, res: ServerResponse) {
       progress: validProgress(body.progress),
       today: validToday(body.today),
       meeting: validMeeting(body.meeting),
+      jointMeeting: validJointMeeting(body.jointMeeting),
     });
     sendJson(res, 200, { reply });
   } catch (err) {

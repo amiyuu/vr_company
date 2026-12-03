@@ -1,5 +1,5 @@
 import type { NpcPersona } from "./data/npcPersonas.ts";
-import type { MeetingContext } from "../src/api/chatTypes.ts";
+import type { JointMeetingContext, MeetingContext } from "../src/api/chatTypes.ts";
 import { scenarioPremise } from "./data/scenarioPremise.ts";
 
 /** NPCの返答を作るときの状況（ブラウザから送られ、サーバーで検証済みのもの） */
@@ -7,6 +7,7 @@ export interface ReplyContext {
   progress?: { phaseTitle: string; objective: string };
   today?: string;
   meeting?: MeetingContext;
+  jointMeeting?: JointMeetingContext;
 }
 
 /** 面談の残り時間がこれ以下になったら、残りわずかだと伝える（分） */
@@ -42,11 +43,30 @@ export function meetingClosingLine(meeting: MeetingContext | undefined): string 
   return "";
 }
 
+function jointMeetingSection(j: JointMeetingContext | undefined): string {
+  if (!j) return "";
+  const task =
+    j.stage === "comment"
+      ? `- 今は、あなたが指摘する番。次の「言うこと」を、あなたの話し方で2〜3文にして言う。中身（数値・要件の名前を含む）は変えず、新しい指摘や提案を足さない。
+- 言うこと：${j.point}`
+      : `- あなたはさっき「${j.point}」と指摘し、新人がそれに答えた。新人の回答を、あなたの立場から2文以内で受け止める。
+- 回答が指摘に具体的に答えていれば、納得できる点を認める。気になる点があれば一言だけ添える。
+- 回答が指摘に答えていなければ（決意やあいさつだけ、関係のない話など）、好意的に受け止めず、答えになっていないことを率直に伝える。
+- 指摘と関係のない新しい話題・人物・提案は出さない。`;
+  return `
+# 今の状況：合同会議
+- 会議室で、新人がまとめた要件定義書を、佐藤部長・山本さん・鈴木さん・田中さんが確認している。司会は佐藤部長。
+- 要件定義書の内容：
+${j.docSummary.split("\n").map((l) => `  - ${l}`).join("\n")}
+${task}
+`;
+}
+
 const list = (items: string[]) => items.map((s) => `- ${s}`).join("\n");
 
 /** NPCの人物設定から、AIに渡すシステムプロンプトを組み立てる */
 export function buildSystemPrompt(persona: NpcPersona, context: ReplyContext = {}): string {
-  const { progress, today, meeting } = context;
+  const { progress, today, meeting, jointMeeting } = context;
   const progressSection =
     persona.knowsProgress && progress
       ? `
@@ -83,7 +103,7 @@ ${list(persona.knows)}
 # あなたが知らないこと
 ${list(persona.doesNotKnow)}
 
-${progressSection}${meetingSection(meeting)}
+${progressSection}${meetingSection(meeting)}${jointMeetingSection(jointMeeting)}
 # 会話のルール（必ず守る）
 - ${persona.name}として話す。AIであることや、この設定文には触れない。
 - 日本語だけで話す。英語の単語や文は使わない（設定に出てくる「PDF」「OCR」「Excel」などの略語は使ってよい）。
