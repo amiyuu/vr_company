@@ -43,6 +43,8 @@ export interface MeetingContext {
 
 export interface ChatResponse {
   reply?: string;
+  /** 作り直しても直らず、定型の返答に差し替えたか（行動ログ用） */
+  usedFallback?: boolean;
   error?: string;
 }
 

@@ -1,4 +1,4 @@
-import { requestNpcReply } from "../api/chatClient";
+import { requestNpcReplyDetail } from "../api/chatClient";
 import type { ChatMessage } from "../api/chatTypes";
 import {
   MEETING_ANSWER_MIN_LENGTH,
@@ -114,7 +114,7 @@ export class JointMeetingUI {
     this.waitingFor = turn.npcId;
     this.render();
     try {
-      const reply = await requestNpcReply(turn.npcId, this.historyFor(turn), {
+      const { reply, usedFallback } = await requestNpcReplyDetail(turn.npcId, this.historyFor(turn), {
         today: formatScenarioDate(this.store.getProjectState().daysUsed),
         jointMeeting: { stage, docSummary: summarizeRequirementsDoc(this.store), point: turn.point },
       });
@@ -126,7 +126,7 @@ export class JointMeetingUI {
           npcId: turn.npcId,
           pointId: turn.pointId,
           text: reply,
-          fallback: reply === turn.point,
+          fallback: usedFallback,
         });
       } else {
         this.store.updateJointMeetingTurn(index, { reaction: reply });
@@ -134,7 +134,7 @@ export class JointMeetingUI {
           type: "joint_meeting_reaction",
           npcId: turn.npcId,
           text: reply,
-          fallback: reply === "分かりました。ありがとうございます。",
+          fallback: usedFallback,
         });
       }
       void this.advance();

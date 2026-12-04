@@ -3,7 +3,6 @@ import { DIFFICULTIES } from "../data/difficulty";
 import {
   DAYS_PER_MAIL_QUESTION,
   MEETING_NPC_ID,
-  MEETING_PHASE_IDS,
   MINUTES_PER_QUESTION,
 } from "../data/meeting";
 import type { GameStore } from "../state/gameStore";
@@ -18,11 +17,10 @@ export interface MeetingStatus {
 
 /**
  * ③ 時間の制約の判定（プログラムが決める。AIには結果だけを伝える）。
- * 時間の制約がかからない相手・フェーズ・難易度では null。
+ * 時間の制約がかからない相手・難易度では null。持ち時間はゲーム全体で共有する（フェーズは問わない）。
  */
 export function getMeetingStatus(store: GameStore, npcId: string): MeetingStatus | null {
   if (npcId !== MEETING_NPC_ID) return null;
-  if (!MEETING_PHASE_IDS.includes(store.getPhaseId())) return null;
   const totalMinutes = DIFFICULTIES[store.getSettings().difficulty].meetingMinutes;
   if (totalMinutes === null) return null;
   const minutesUsed = store.getProjectState().clientMeetingMinutesUsed;

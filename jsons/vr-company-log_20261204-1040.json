@@ -1,0 +1,6856 @@
+{
+  "format": "vr-company-log",
+  "version": 7,
+  "scenarioId": "thesis-archive",
+  "exportedAt": "2026-12-04T01:40:10.664Z",
+  "settings": {
+    "difficulty": "normal",
+    "hintsEnabled": true,
+    "group": "A",
+    "feedback": "on"
+  },
+  "summary": {
+    "attempts": 5,
+    "currentPhase": {
+      "id": "policy",
+      "title": "要件定義書の作成"
+    },
+    "firstEventAt": "2026-12-02T20:54:27.279Z",
+    "eventCount": 654,
+    "playerMessages": 89,
+    "records": 17,
+    "reports": 6
+  },
+  "state": {
+    "phaseHistory": [
+      {
+        "phaseId": "orientation",
+        "completedAt": 1796345950176
+      },
+      {
+        "phaseId": "clientHearing",
+        "completedAt": 1796346717701
+      },
+      {
+        "phaseId": "fieldHearing",
+        "completedAt": 1796346775185
+      },
+      {
+        "phaseId": "devCoordination",
+        "completedAt": 1796347364883
+      },
+      {
+        "phaseId": "adjustment",
+        "completedAt": 1796347634869
+      }
+    ],
+    "records": [
+      {
+        "heading": "管理方法",
+        "summary": "現在は、紙の冊子と図書館が管理するExcelの目録しかないんです。\n紙でexcel目録管理",
+        "source": {
+          "npcId": "client",
+          "messageIndex": 4
+        },
+        "id": "mx8a1vux-3x9cs",
+        "createdAt": 1796346040713,
+        "detected": [
+          {
+            "itemId": "currentManagement",
+            "value": "紙の冊子と図書館が管理するExcelの目録のみ。"
+          }
+        ]
+      },
+      {
+        "heading": "困りごと",
+        "summary": "キーワードやテーマで探せなくて、論文がどこにあるか分からないので、図書館に問い合わせが集中して困っています。",
+        "source": {
+          "npcId": "client",
+          "messageIndex": 4
+        },
+        "id": "mx8a2lju-flwea",
+        "createdAt": 1796346074010,
+        "detected": [
+          {
+            "itemId": "problem",
+            "value": "論文がどこにあるか分からないため図書館に問い合わせが集中している"
+          }
+        ]
+      },
+      {
+        "heading": "予算と、期間",
+        "summary": "予算は300万円程度を考えているんです。来年4月の新年度から使い始めたいのですが、どうでしょうか。",
+        "source": {
+          "npcId": "client",
+          "messageIndex": 6
+        },
+        "id": "mx8a3ia2-r7cwp",
+        "createdAt": 1796346116426,
+        "detected": [
+          {
+            "itemId": "budget",
+            "value": "予算は300万円程度を考えている"
+          },
+          {
+            "itemId": "deadline",
+            "value": "来年4月の新年度から使い始めたい"
+          }
+        ]
+      },
+      {
+        "heading": "利用者",
+        "summary": "先行研究を探す在学生と、指導に使う教員",
+        "source": {
+          "npcId": "client",
+          "messageIndex": 8
+        },
+        "id": "mx8a6iaz-3mglz",
+        "createdAt": 1796346256427,
+        "detected": [
+          {
+            "itemId": "users",
+            "value": "先行研究を探す在学生と指導に使う教員"
+          }
+        ]
+      },
+      {
+        "heading": "利用者希望",
+        "summary": "主な利用者は先行研究を探す在学生と、指導に使う教員です。将来的には卒業生にも使ってほしいと思っています。",
+        "source": {
+          "npcId": "client",
+          "messageIndex": 8
+        },
+        "id": "mx8a7lwg-ihpgu",
+        "createdAt": 1796346307744,
+        "detected": [
+          {
+            "itemId": "users",
+            "value": "主な利用者は在学生と指導に使う教員で、将来的には卒業生への拡大も希望している"
+          }
+        ]
+      },
+      {
+        "heading": "検索方法について",
+        "summary": "キーワード検索、論文の本文まで検索できるのは、あればうれしい程度です。",
+        "source": {
+          "npcId": "client",
+          "messageIndex": 10
+        },
+        "id": "mx8a8qmn-1csii",
+        "createdAt": 1796346360527,
+        "detected": []
+      },
+      {
+        "heading": "方針",
+        "summary": "それと、紙の論文を電子化するかどうかは費用次第で決めたいので、選択肢ごとの費用と期間を出してもらえれば、こちらで判断します。",
+        "source": {
+          "npcId": "client",
+          "messageIndex": 10
+        },
+        "id": "mx8a9b1u-do99u",
+        "createdAt": 1796346386994,
+        "detected": []
+      },
+      {
+        "heading": "開始期間",
+        "summary": "利用者と来年4月という時期が分かったのですね。",
+        "source": {
+          "npcId": "manager",
+          "messageIndex": 11
+        },
+        "id": "mx8adxtn-9j1ao",
+        "createdAt": 1796346603131,
+        "detected": [
+          {
+            "itemId": "deadline",
+            "value": "来年4月から使い始めたい。"
+          }
+        ]
+      },
+      {
+        "heading": "データ量",
+        "summary": "対象は卒業論文と修士論文で、約15年分・約3,000件あるんです。",
+        "source": {
+          "npcId": "client",
+          "messageIndex": 12
+        },
+        "id": "mx8afmue-f3dij",
+        "createdAt": 1796346682214,
+        "detected": [
+          {
+            "itemId": "targetData",
+            "value": "卒業論文と修士論文で約15年分、約3000件が対象です。"
+          }
+        ]
+      },
+      {
+        "heading": "公開範囲について",
+        "summary": "学外に公開するかどうかは迷っていて、著作権や執筆者本人の同意の扱いがよく分かって",
+        "source": {
+          "npcId": "client",
+          "messageIndex": 14
+        },
+        "id": "mx8ag9u5-uqm4d",
+        "createdAt": 1796346712013,
+        "detected": [
+          {
+            "itemId": "publicScope",
+            "value": "学外に公開するか迷っており、著作権や同意の扱いが不明。"
+          }
+        ]
+      },
+      {
+        "heading": "実態、問題",
+        "summary": "論文に関する問い合わせは週に10件ほどあって、そのたびに手作業で探しているので大変です。論文管理は職員2名が他の業務と兼務しているので、これ以上作業が増えると回らないのが実態ですね。",
+        "source": {
+          "npcId": "staff",
+          "messageIndex": 4
+        },
+        "id": "mx8ahgyh-mggsk",
+        "createdAt": 1796346767897,
+        "detected": [
+          {
+            "itemId": "problem",
+            "value": "週10件の論文問い合わせに手作業で対応しており大変"
+          },
+          {
+            "itemId": "operation",
+            "value": "職員2名が他の業務と兼務しながら論文管理を担当している"
+          }
+        ]
+      },
+      {
+        "heading": "キーワード期間",
+        "summary": "キーワード検索などの基本的な検索システムなら2か月程度で作れますが、論文本文の全文検索にはPDFのテキスト化が必要です。紙の論文はスキャンと文字認識が必要になるため、件数が多いと工数とコストが大きくなります。そのあたりの対象データをどうするか教えてもらえますか。",
+        "source": {
+          "npcId": "engineer",
+          "messageIndex": 4
+        },
+        "id": "mx8ak6jh-sr6rm",
+        "createdAt": 1796346894365,
+        "detected": [
+          {
+            "itemId": "fullTextCost",
+            "value": "論文の本文まで検索できるようにする場合、PDFのテキスト化や紙のスキャン・文字認識に工数とコストがかかる。"
+          }
+        ]
+      },
+      {
+        "heading": "データの種類",
+        "summary": "Excelの目録に入っているのは、タイトルと著者と年度と指導教員だけですね。要旨やキーワードは入っていません。",
+        "source": {
+          "npcId": "staff",
+          "messageIndex": 6
+        },
+        "id": "mx8anhfm-m4ufd",
+        "createdAt": 1796347048450,
+        "detected": [
+          {
+            "itemId": "currentManagement",
+            "value": "Excelの目録にはタイトル、著者、年度、指導教員のみ入っており要旨やキーワードはない"
+          }
+        ]
+      },
+      {
+        "heading": "公開範囲",
+        "summary": "企業との共同研究による論文など、一部は非公開指定があるんです。外部の方には見せられないものも混ざっているので、そのあたりの管理はどうなるのか気になっています。",
+        "source": {
+          "npcId": "staff",
+          "messageIndex": 10
+        },
+        "id": "mx8aqgj7-lqopm",
+        "createdAt": 1796347187251,
+        "detected": [
+          {
+            "itemId": "confidential",
+            "value": "企業との共同研究による論文など、一部非公開指定があり外部に見せられないものも混ざっている。"
+          }
+        ]
+      },
+      {
+        "heading": "追加期間",
+        "summary": "学内アカウントでのログイン連携を追加すれば、アクセス制限をかけることができます。ただ、その連携には追加で1か月程度かかることになります。",
+        "source": {
+          "npcId": "engineer",
+          "messageIndex": 14
+        },
+        "id": "mx8arxfu-00bsp",
+        "createdAt": 1796347255818,
+        "detected": []
+      },
+      {
+        "heading": "期間",
+        "summary": "開発の後にテストと受け入れ確認でおよそ2週間かかるので、それも含めて考えておくといいですよ。正確な見積もりは公開範囲などの要件がすべて決まってから出せるので、引き続き整理を進めていきましょう。",
+        "source": {
+          "npcId": "engineer",
+          "messageIndex": 18
+        },
+        "id": "mx8au1sm-nkrhe",
+        "createdAt": 1796347354774,
+        "detected": []
+      },
+      {
+        "heading": "期間",
+        "summary": "タイトルや著者、年度、キーワードで探す基本の検索システムはおよそ200万円で2か月かかり、学内アカウントでのログイン連携は追加でおよそ50万円と1か月かかります。単純に足すと、およそ250万円で3か月かかりますが、期間は並行して進められる部分もあるので長めの見積もりになりますね。",
+        "source": {
+          "npcId": "engineer",
+          "messageIndex": 16
+        },
+        "id": "mx8au5qb-rd6g6",
+        "createdAt": 1796347359875,
+        "detected": [
+          {
+            "itemId": "budget",
+            "value": "基本の検索システム約200万円、ログイン連携約50万円で、合計およそ250万円。"
+          }
+        ]
+      }
+    ],
+    "memo": "",
+    "project": {
+      "daysUsed": 0,
+      "clientMeetingMinutesUsed": 18,
+      "launchDelayDays": 0,
+      "plannedWorkDays": 104,
+      "budgetEstimate": 300,
+      "clientTrust": 45,
+      "staffCooperation": 55,
+      "risks": [
+        {
+          "id": "confidential",
+          "status": "found"
+        }
+      ]
+    },
+    "decisions": {
+      "scope": {
+        "choices": {
+          "paper": "all",
+          "fullText": "later",
+          "login": "later",
+          "launch": "keep"
+        },
+        "reason": "本文検索はあって欲しい程度、ログインまで入れてしまうと予算が超えてしまうため、図書館の人の負担を少しでも減らしたいと思った",
+        "decidedAt": 1796347592663
+      },
+      "publicScope": {
+        "choices": {
+          "scope": "internal"
+        },
+        "reason": "予算を検討した結果学内限定の方がいいと思いました",
+        "decidedAt": 1796347634825
+      }
+    },
+    "branches": {
+      "confidential": "prepared"
+    },
+    "decisionBaseline": {
+      "daysUsed": 0,
+      "clientMeetingMinutesUsed": 18,
+      "launchDelayDays": 0,
+      "plannedWorkDays": null,
+      "budgetEstimate": null,
+      "clientTrust": 50,
+      "staffCooperation": 50,
+      "risks": []
+    },
+    "ending": {
+      "endingId": "good",
+      "problems": [],
+      "message": "予算と期間に収まり、山本さんと鈴木さん、両方の事情をふまえた内容になっていますね。今日の会議で出た点を反映して、正式な合意に進みましょう。お疲れさまでした。",
+      "path": {
+        "scope": {
+          "paper": "all",
+          "fullText": "later",
+          "login": "later",
+          "launch": "keep"
+        },
+        "confidential": "prepared",
+        "publicScope": "internal"
+      },
+      "counterfactuals": {
+        "timeLimit": null,
+        "confidential": [
+          {
+            "change": "confidential=rework",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "lowCooperation"
+              }
+            ]
+          }
+        ],
+        "scope": [
+          {
+            "change": "scope:paper=none,fullText=later,login=later,launch=keep",
+            "endingId": "good",
+            "problems": [],
+            "cost": 200,
+            "days": 74
+          },
+          {
+            "change": "scope:paper=none,fullText=later,login=later,launch=delay",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 200,
+            "days": 74
+          },
+          {
+            "change": "scope:paper=none,fullText=later,login=include,launch=keep",
+            "endingId": "good",
+            "problems": [],
+            "cost": 250,
+            "days": 104
+          },
+          {
+            "change": "scope:paper=none,fullText=later,login=include,launch=delay",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 250,
+            "days": 104
+          },
+          {
+            "change": "scope:paper=none,fullText=include,login=later,launch=keep",
+            "endingId": "good",
+            "problems": [],
+            "cost": 220,
+            "days": 88
+          },
+          {
+            "change": "scope:paper=none,fullText=include,login=later,launch=delay",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 220,
+            "days": 88
+          },
+          {
+            "change": "scope:paper=none,fullText=include,login=include,launch=keep",
+            "endingId": "good",
+            "problems": [],
+            "cost": 270,
+            "days": 118
+          },
+          {
+            "change": "scope:paper=none,fullText=include,login=include,launch=delay",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 270,
+            "days": 118
+          },
+          {
+            "change": "scope:paper=half,fullText=later,login=later,launch=keep",
+            "endingId": "good",
+            "problems": [],
+            "cost": 250,
+            "days": 88
+          },
+          {
+            "change": "scope:paper=half,fullText=later,login=later,launch=delay",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 250,
+            "days": 88
+          },
+          {
+            "change": "scope:paper=half,fullText=later,login=include,launch=keep",
+            "endingId": "good",
+            "problems": [],
+            "cost": 300,
+            "days": 118
+          },
+          {
+            "change": "scope:paper=half,fullText=later,login=include,launch=delay",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 300,
+            "days": 118
+          },
+          {
+            "change": "scope:paper=half,fullText=include,login=later,launch=keep",
+            "endingId": "good",
+            "problems": [],
+            "cost": 270,
+            "days": 102
+          },
+          {
+            "change": "scope:paper=half,fullText=include,login=later,launch=delay",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 270,
+            "days": 102
+          },
+          {
+            "change": "scope:paper=half,fullText=include,login=include,launch=keep",
+            "endingId": "bad",
+            "problems": [
+              {
+                "id": "overBudget",
+                "amount": 20
+              },
+              {
+                "id": "late",
+                "amount": 11
+              }
+            ],
+            "cost": 320,
+            "days": 132
+          },
+          {
+            "change": "scope:paper=half,fullText=include,login=include,launch=delay",
+            "endingId": "bad",
+            "problems": [
+              {
+                "id": "overBudget",
+                "amount": 20
+              },
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 320,
+            "days": 132
+          },
+          {
+            "change": "scope:paper=all,fullText=later,login=later,launch=keep",
+            "endingId": "good",
+            "problems": [],
+            "cost": 300,
+            "days": 104
+          },
+          {
+            "change": "scope:paper=all,fullText=later,login=later,launch=delay",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 300,
+            "days": 104
+          },
+          {
+            "change": "scope:paper=all,fullText=later,login=include,launch=keep",
+            "endingId": "bad",
+            "problems": [
+              {
+                "id": "overBudget",
+                "amount": 50
+              },
+              {
+                "id": "late",
+                "amount": 13
+              }
+            ],
+            "cost": 350,
+            "days": 134
+          },
+          {
+            "change": "scope:paper=all,fullText=later,login=include,launch=delay",
+            "endingId": "bad",
+            "problems": [
+              {
+                "id": "overBudget",
+                "amount": 50
+              },
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 350,
+            "days": 134
+          },
+          {
+            "change": "scope:paper=all,fullText=include,login=later,launch=keep",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "overBudget",
+                "amount": 20
+              }
+            ],
+            "cost": 320,
+            "days": 118
+          },
+          {
+            "change": "scope:paper=all,fullText=include,login=later,launch=delay",
+            "endingId": "bad",
+            "problems": [
+              {
+                "id": "overBudget",
+                "amount": 20
+              },
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 320,
+            "days": 118
+          },
+          {
+            "change": "scope:paper=all,fullText=include,login=include,launch=keep",
+            "endingId": "bad",
+            "problems": [
+              {
+                "id": "overBudget",
+                "amount": 70
+              },
+              {
+                "id": "late",
+                "amount": 27
+              }
+            ],
+            "cost": 370,
+            "days": 148
+          },
+          {
+            "change": "scope:paper=all,fullText=include,login=include,launch=delay",
+            "endingId": "bad",
+            "problems": [
+              {
+                "id": "overBudget",
+                "amount": 70
+              },
+              {
+                "id": "lowTrust"
+              }
+            ],
+            "cost": 370,
+            "days": 148
+          }
+        ],
+        "publicScope": [
+          {
+            "change": "publicScope=external",
+            "endingId": "normal",
+            "problems": [
+              {
+                "id": "overBudget",
+                "amount": 30
+              }
+            ]
+          },
+          {
+            "change": "publicScope=confirm",
+            "endingId": "good",
+            "problems": []
+          }
+        ]
+      },
+      "decidedAt": 1796348335949
+    },
+    "requirementsDoc": {
+      "purpose": "論文検索システムがexcel目録管理のみで検索して対応までに時間がかかる。図書館の職員の負担を減らす、論文検索をしやすくする学生の体験を少しでも向上させる",
+      "users": "学生や教員、卒業生",
+      "priorities": {
+        "search": "高",
+        "login": "低",
+        "publicScope": "中",
+        "fullText": "低",
+        "paper": "高"
+      },
+      "notes": {
+        "paper": "負担増"
+      },
+      "risks": "ログイン機能、本文検索には別途費用と期間が必要、紙ベースからシステムを移行するのに追加の時間がかかる可能性がある。",
+      "submittedAt": 1796347791065
+    },
+    "jointMeeting": {
+      "turns": [
+        {
+          "npcId": "client",
+          "pointId": "internalOnly",
+          "point": "まずは学内限定で公開するんですね。卒業生にも使ってほしかったので、学外への公開をこの先どう考えているか知りたいです。",
+          "comment": "まずは学内限定で公開するんですね。卒業生にも使ってほしかったので、学外への公開をこの先どう考えているか知りたいです。",
+          "answer": "今回は予算の制限上そうなりましたが、今後他の機会に実装ということになりそうです",
+          "reaction": "そうですね、予算の都合なら仕方ありませんね。ただ、卒業生からも使いたいという声は聞いているので、いつか学外からも使えるようになると本当に助かります。"
+        },
+        {
+          "npcId": "staff",
+          "pointId": "paperWork",
+          "point": "紙の論文を電子化するなら、冊子を探して外注に出す準備は図書館でやることになりますよね。職員2名で兼務しているので、作業の段取りが気になります。",
+          "comment": "紙の論文を電子化するなら、冊子を探して外注に出す準備は図書館でやることになりますよね。職員2名で兼務しているので、作業の段取りが気になります。",
+          "answer": "それについてシステムの実装運用テストと同時並行して進めていただきたく思います。人手についてなどはまだ検討できていません。すみません",
+          "reaction": "テストと並行して進めると言われても、人手が足りない状態でどうやって段取りをつければいいのか具体的に分かっていません。もう少し私たちの作業負担が減るような現実的な進め方を教えてもらえないでしょうか。"
+        },
+        {
+          "npcId": "engineer",
+          "pointId": "default",
+          "point": "このスケジュールなら、3月15日ごろに終わる見込みで、4月1日の運用開始に間に合いますね。ただ、足した見積もりなので、どこかが遅れたときにどうするかは決めておきたいです。",
+          "comment": "このスケジュールなら、3月15日ごろに終わる見込みで、4月1日の運用開始に間に合いますね。ただ、足した見積もりなので、どこかが遅れたときにどうするかは決めておきたいです。",
+          "answer": "そこは後ろ倒しになってしまうかなと思います。ただしシステムの移行は同時並行してできるのでそこは臨時のバイトやボランティアを雇うなどして行なっていただけないでしょうか",
+          "reaction": "後ろ倒しになる可能性があることを認めてくれたのは分かりますが、バイトやボランティアを雇う運用面の話は私ではなく図書館側で調整してもらう話になります。スケジュールが遅れたときに対応できる予備日をどれくらい確保するかという技術的な計画をもっと詰めておきたいですね。"
+        }
+      ],
+      "startedAt": 1796347791639,
+      "finishedAt": 1796348335957
+    }
+  },
+  "events": [
+    {
+      "t": 1796244867279,
+      "attempt": 1,
+      "phaseId": "hearingDone",
+      "type": "session_start",
+      "difficulty": "hard",
+      "hintsEnabled": false
+    },
+    {
+      "t": 1796244885736,
+      "attempt": 1,
+      "phaseId": "hearingDone",
+      "type": "session_start",
+      "difficulty": "hard",
+      "hintsEnabled": false
+    },
+    {
+      "t": 1796245118459,
+      "attempt": 1,
+      "phaseId": "hearingDone",
+      "type": "session_start",
+      "difficulty": "hard",
+      "hintsEnabled": false
+    },
+    {
+      "t": 1796245121373,
+      "attempt": 1,
+      "phaseId": "hearingDone",
+      "type": "setting",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796245124117,
+      "attempt": 1,
+      "phaseId": "hearingDone",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796245140860,
+      "attempt": 2,
+      "phaseId": "",
+      "type": "reset"
+    },
+    {
+      "t": 1796245141027,
+      "attempt": 2,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796245151866,
+      "attempt": 2,
+      "phaseId": "orientation",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245161522,
+      "attempt": 2,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 0,
+      "text": "ようこそ、VR COMPANYへ。今日からプロジェクトデザイナーとして働いてもらいます。"
+    },
+    {
+      "t": 1796245161522,
+      "attempt": 2,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 1,
+      "text": "早速ですが、大学から『卒業生の論文を簡単に探せるシステム』の依頼が来ています。"
+    },
+    {
+      "t": 1796245161523,
+      "attempt": 2,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 2,
+      "text": "まずは会議室にいる顧客の山本さんに話を聞いてみてください。予算と納期も意識してくださいね。"
+    },
+    {
+      "t": 1796245161523,
+      "attempt": 2,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 3,
+      "text": "聞いた内容は業務ノートに記録すること。何を聞けばいいか迷ったら、いつでも私に進捗を報告・相談してください。"
+    },
+    {
+      "t": 1796245161533,
+      "attempt": 2,
+      "phaseId": "orientation",
+      "type": "intro_finished",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245161533,
+      "attempt": 2,
+      "phaseId": "orientation",
+      "type": "phase_advance",
+      "from": "orientation",
+      "to": "clientHearing"
+    },
+    {
+      "t": 1796245164021,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245170391,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245173104,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 0,
+      "text": "はじめまして。今日はよろしくお願いします。"
+    },
+    {
+      "t": 1796245173105,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 1,
+      "text": "卒業生の論文がたくさんあるのですが、探すのがとにかく大変で……。"
+    },
+    {
+      "t": 1796245173105,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 2,
+      "text": "もっと簡単に論文を探せるようにしてほしいんです。具体的に何が必要かは、正直まだよく分かっていなくて。"
+    },
+    {
+      "t": 1796245173110,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "intro_finished",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245195653,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 3,
+      "text": "これからよろしくお願いします。今回の論文検索についての依頼内容について詳しく教えてください"
+    },
+    {
+      "t": 1796245196813,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 4,
+      "text": "学生や教員が過去の卒業論文や修士論文を、もっと簡単に探せるようにしたいんです。今は紙の冊子とExcelの目録しかなくて、キーワードやテーマで探せないものだから、図書館に問い合わせが集中してしまって困っています。"
+    },
+    {
+      "t": 1796245197409,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 4,
+      "itemIds": [
+        "users",
+        "problem"
+      ]
+    },
+    {
+      "t": 1796245226654,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx6m138e-xrg4h",
+      "heading": "誰が、利用するか",
+      "summary": "学生や教員が過去の卒業論文や修士論文を、もっと簡単に探せるようにしたいんです。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 4
+      }
+    },
+    {
+      "t": 1796245227378,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx6m138e-xrg4h",
+      "itemIds": [
+        "users"
+      ]
+    },
+    {
+      "t": 1796245234737,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx6m19gx-lrwe6",
+      "heading": "困りごと",
+      "summary": "今は紙の冊子とExcelの目録しかなくて、キーワードやテーマで探せないものだから、図書館に問い合わせが集中してしまって困っています。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 4
+      }
+    },
+    {
+      "t": 1796245235476,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx6m19gx-lrwe6",
+      "itemIds": [
+        "problem",
+        "currentManagement"
+      ]
+    },
+    {
+      "t": 1796245236154,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245241056,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245242588,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 4,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796245242591,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "report",
+      "advancedTo": [],
+      "message": "報告ありがとう。でも、まだ確認できていないことがありそうですね。山本さんに、もう少し話を聞いてみてはどうでしょう。聞いた内容は業務ノートに記録しておいてくださいね。"
+    },
+    {
+      "t": 1796245242592,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 5,
+      "text": "報告ありがとう。でも、まだ確認できていないことがありそうですね。山本さんに、もう少し話を聞いてみてはどうでしょう。聞いた内容は業務ノートに記録しておいてくださいね。"
+    },
+    {
+      "t": 1796245248405,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245252780,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245271151,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 5,
+      "text": "予算や納期などはどれくらいを想定していますか"
+    },
+    {
+      "t": 1796245272082,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 6,
+      "text": "予算は300万円程度を考えていて、来年4月の新年度から使い始めたいと思っています。ただ、学外の卒業生にも使ってもらうかどうかは迷っていて、著作権や執筆者本人の同意の扱いがよく分からないんです。"
+    },
+    {
+      "t": 1796245272802,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 6,
+      "itemIds": [
+        "budget",
+        "deadline",
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796245286037,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx6m2d1x-hcpiq",
+      "heading": "予算",
+      "summary": "予算は300万円程度",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 6
+      }
+    },
+    {
+      "t": 1796245286715,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx6m2d1x-hcpiq",
+      "itemIds": [
+        "budget"
+      ]
+    },
+    {
+      "t": 1796245299253,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx6m2n91-5cm26",
+      "heading": "期間",
+      "summary": "来年4月の新年度から使い始めたいと思っています。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 6
+      }
+    },
+    {
+      "t": 1796245299977,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx6m2n91-5cm26",
+      "itemIds": [
+        "deadline"
+      ]
+    },
+    {
+      "t": 1796245326255,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx6m3833-i531q",
+      "heading": "利用範囲、著作権の扱い迷い",
+      "summary": "ただ、学外の卒業生にも使ってもらうかどうかは迷っていて、著作権や執筆者本人の同意の扱いがよく分からないんです。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 6
+      }
+    },
+    {
+      "t": 1796245327012,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx6m3833-i531q",
+      "itemIds": [
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796245327539,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245330969,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245332087,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 6,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796245332092,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "report",
+      "advancedTo": [],
+      "message": "なるほど。例えば「どんな論文を、どれくらいの量扱うのか」は確認できましたか？ 要件を決めるうえで大事な観点です。誰に聞けば分かりそうか、考えてみてください。"
+    },
+    {
+      "t": 1796245332093,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 7,
+      "text": "なるほど。例えば「どんな論文を、どれくらいの量扱うのか」は確認できましたか？ 要件を決めるうえで大事な観点です。誰に聞けば分かりそうか、考えてみてください。"
+    },
+    {
+      "t": 1796245335738,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245338647,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796245341071,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 0,
+      "text": "図書館で論文の管理をしている鈴木です。"
+    },
+    {
+      "t": 1796245341072,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 1,
+      "text": "今は紙の目録とExcelで管理していて、問い合わせが来るたびに手作業で探しています。"
+    },
+    {
+      "t": 1796245341072,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 2,
+      "text": "新しいシステムを入れるなら、登録や更新の手間が増えないようにしてほしいですね。"
+    },
+    {
+      "t": 1796245341075,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "intro_finished",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796245362737,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 3,
+      "text": "実際どれくらいの論文量を扱っているのでしょうか、管理の実態を教えてください"
+    },
+    {
+      "t": 1796245363864,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 4,
+      "text": "論文の管理については、直近の五年分だけPDF化されていますが、それ以前のものは紙のままで保管している状態です。Excelの目録にはタイトルや著者、年度、そして指導教員の情報が入力されていますが、要旨やキーワードまでは入っていません。職員は二名しかおらず、他の業務と兼務しながら対応しているので、これ以上の登録作業が増えると現場が回らなくなってしまうんです。"
+    },
+    {
+      "t": 1796245364764,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 4,
+      "itemIds": [
+        "currentManagement",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796245366771,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796245390154,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx6m4le2-8rqvs",
+      "heading": "管理論文量",
+      "summary": "論文の管理については、直近の五年分だけPDF化されていますが、それ以前のものは紙のままで保管している状態です。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 4
+      }
+    },
+    {
+      "t": 1796245391125,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx6m4le2-8rqvs",
+      "itemIds": [
+        "currentManagement"
+      ]
+    },
+    {
+      "t": 1796245418287,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx6m573j-6kdn8",
+      "heading": "困りごと、検索、登録作業",
+      "summary": "・Excelの目録にはタイトルや著者、年度、そして指導教員の情報が入力されていますが、要旨やキーワードまでは入っていません。\n・職員は二名しかおらず、他の業務と兼務しながら対応しているので、これ以上の登録作業が増えると現場が回らなくなってしまうんです。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 4
+      }
+    },
+    {
+      "t": 1796245419088,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx6m573j-6kdn8",
+      "itemIds": [
+        "currentManagement",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796245419754,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796245419754,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796245423324,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245424321,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796245458073,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796245459281,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245466258,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245467821,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 8,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796245467829,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "report",
+      "advancedTo": [],
+      "message": "まだ記録できていない情報がありますね。「対象データ」は山本さんに聞いてみてください。記録するときは、見出しを「対象データ」にしておくと整理しやすいですよ。"
+    },
+    {
+      "t": 1796245467829,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 9,
+      "text": "まだ記録できていない情報がありますね。「対象データ」は山本さんに聞いてみてください。記録するときは、見出しを「対象データ」にしておくと整理しやすいですよ。"
+    },
+    {
+      "t": 1796245471023,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245477809,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245486466,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 7,
+      "text": "論文管理の対象データはどのようなものでしょうか"
+    },
+    {
+      "t": 1796245487345,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 8,
+      "text": "対象となるのは卒業論文と修士論文で、約15年分で約3,000件あるんです。ただ、図書館での具体的な管理方法や作業の詳細については、現場の鈴木さんに聞いてみないと分からない部分もあります。"
+    },
+    {
+      "t": 1796245488201,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 8,
+      "itemIds": [
+        "targetData"
+      ]
+    },
+    {
+      "t": 1796245497234,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx6m6w0i-6ouj2",
+      "heading": "対象のデータ",
+      "summary": "対象となるのは卒業論文と修士論文で、約15年分で約3,000件あるんです。ただ、図書館での具体的な管理方法や作業の詳細については、現場の鈴木さんに聞いてみないと分からない部分もあります。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 8
+      }
+    },
+    {
+      "t": 1796245498032,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx6m6w0i-6ouj2",
+      "itemIds": [
+        "targetData"
+      ]
+    },
+    {
+      "t": 1796245498346,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245503078,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245504454,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 10,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796245504458,
+      "attempt": 2,
+      "phaseId": "clientHearing",
+      "type": "phase_advance",
+      "from": "clientHearing",
+      "to": "fieldHearing"
+    },
+    {
+      "t": 1796245504464,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "report",
+      "advancedTo": [
+        "fieldHearing"
+      ],
+      "message": "顧客の要望がだいぶ見えてきましたね。ただ、実際に論文を管理しているのは図書館です。次は現場の鈴木さんに、今の業務の様子を聞いてみてください。"
+    },
+    {
+      "t": 1796245504464,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 11,
+      "text": "顧客の要望がだいぶ見えてきましたね。ただ、実際に論文を管理しているのは図書館です。次は現場の鈴木さんに、今の業務の様子を聞いてみてください。"
+    },
+    {
+      "t": 1796245513306,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245516731,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796245522171,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796245526106,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796245527638,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796245531235,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245532504,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 12,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796245532511,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "report",
+      "advancedTo": [],
+      "message": "報告ありがとう。でも、まだ確認できていないことがありそうですね。鈴木さんに、もう少し話を聞いてみてはどうでしょう。聞いた内容は業務ノートに記録しておいてくださいね。"
+    },
+    {
+      "t": 1796245532511,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 13,
+      "text": "報告ありがとう。でも、まだ確認できていないことがありそうですね。鈴木さんに、もう少し話を聞いてみてはどうでしょう。聞いた内容は業務ノートに記録しておいてくださいね。"
+    },
+    {
+      "t": 1796245542175,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 14,
+      "text": "今の困り事は聞きました"
+    },
+    {
+      "t": 1796245543193,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 15,
+      "text": "困り事のヒアリング、お疲れ様でした。現場ならではの課題が見えてきたようですね。次は、これまでのヒアリング内容をもとに、どんな機能が必要か整理してみましょう。"
+    },
+    {
+      "t": 1796245543820,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "detected",
+      "npcId": "manager",
+      "index": 15,
+      "itemIds": []
+    },
+    {
+      "t": 1796245548989,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245552187,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796245566540,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 5,
+      "text": "どんな機能があれば望ましいですか？検索キーワードなどですか"
+    },
+    {
+      "t": 1796245567536,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 6,
+      "text": "検索機能については便利になるとは思いますが、新しいシステムで論文を登録する作業が増えてしまうと、兼務している私たちの負担が大きくなってしまいます。そのため、問い合わせへの対応を楽にできることは希望しますが、日々のデータ入力の手間が増えない仕組みにしてほしいですね。"
+    },
+    {
+      "t": 1796245568069,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 6,
+      "itemIds": [
+        "operation"
+      ]
+    },
+    {
+      "t": 1796245594387,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "record_add",
+      "recordId": "mx6m8yz7-d4fkg",
+      "heading": "希望の機能、登録作業",
+      "summary": "検索機能については便利になるとは思いますが、新しいシステムで論文を登録する作業が増えてしまうと、兼務している私たちの負担が大きくなってしまいます。そのため、問い合わせへの対応を楽にできることは希望しますが、日々のデータ入力の手間が増えない仕組みにしてほしいですね。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 6
+      }
+    },
+    {
+      "t": 1796245595463,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "record_detected",
+      "recordId": "mx6m8yz7-d4fkg",
+      "itemIds": [
+        "operation"
+      ]
+    },
+    {
+      "t": 1796245598037,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796245601205,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245602404,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 16,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796245602407,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "report",
+      "advancedTo": [],
+      "message": "なるほど。例えば「公開してはいけない論文はないか」は確認できましたか？ 要件を決めるうえで大事な観点です。誰に聞けば分かりそうか、考えてみてください。"
+    },
+    {
+      "t": 1796245602408,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 17,
+      "text": "なるほど。例えば「公開してはいけない論文はないか」は確認できましたか？ 要件を決めるうえで大事な観点です。誰に聞けば分かりそうか、考えてみてください。"
+    },
+    {
+      "t": 1796245606521,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245611037,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245620970,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 9,
+      "text": "論文の公開範囲について教えてください"
+    },
+    {
+      "t": 1796245622014,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 10,
+      "text": "学外に公開するかどうかは、まだ迷っているんです。著作権や執筆者本人の同意の扱いがよく分からなくて、どうしたものかと悩んでいます。"
+    },
+    {
+      "t": 1796245623218,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 10,
+      "itemIds": [
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796245640882,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 11,
+      "text": "今まではどうしていたのですか"
+    },
+    {
+      "t": 1796245641984,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 12,
+      "text": "これまでは、図書館にある紙の冊子を直接見たり、図書館が管理しているExcelの目録を頼りに探したりしていました。ただ、それだとキーワードやテーマで論文を探すことができなくて、どこにどんな論文があるのか分からなくなってしまうんです。"
+    },
+    {
+      "t": 1796245642612,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 12,
+      "itemIds": [
+        "problem",
+        "currentManagement"
+      ]
+    },
+    {
+      "t": 1796245664806,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "record_add",
+      "recordId": "mx6mahba-5yo7o",
+      "heading": "顧客の困りごと",
+      "summary": "これまでは、図書館にある紙の冊子を直接見たり、図書館が管理しているExcelの目録を頼りに探したりしていました。ただ、それだとキーワードやテーマで論文を探すことができなくて、どこにどんな論文があるのか分からなくなってしまうんです。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 12
+      }
+    },
+    {
+      "t": 1796245665786,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "record_detected",
+      "recordId": "mx6mahba-5yo7o",
+      "itemIds": [
+        "currentManagement",
+        "problem"
+      ]
+    },
+    {
+      "t": 1796245673689,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "record_add",
+      "recordId": "mx6mao61-7tkw9",
+      "heading": "公開範囲について",
+      "summary": "学外に公開するかどうかは、まだ迷っているんです。著作権や執筆者本人の同意の扱いがよく分からなくて、どうしたものかと悩んでいます。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 10
+      }
+    },
+    {
+      "t": 1796245674528,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "record_detected",
+      "recordId": "mx6mao61-7tkw9",
+      "itemIds": [
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796245674554,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796245677844,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245679021,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 18,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796245679029,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "report",
+      "advancedTo": [],
+      "message": "まだ記録できていない情報がありますね。「非公開の論文」は鈴木さんに聞いてみてください。記録するときは、見出しを「非公開の論文」にしておくと整理しやすいですよ。"
+    },
+    {
+      "t": 1796245679030,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 19,
+      "text": "まだ記録できていない情報がありますね。「非公開の論文」は鈴木さんに聞いてみてください。記録するときは、見出しを「非公開の論文」にしておくと整理しやすいですよ。"
+    },
+    {
+      "t": 1796245684589,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245687371,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796245695984,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 7,
+      "text": "非公開の論文について教えてください"
+    },
+    {
+      "t": 1796245697462,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 8,
+      "text": "非公開の論文については、企業との共同研究による論文などがあり、一部は一般の方には見られないように非公開の指定がされています。そのため、システムで検索する場合でも、そうした非公開の論文が勝手に表示されないようにしっかり制限できる管理機能が必要ですね。"
+    },
+    {
+      "t": 1796245698388,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 8,
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796245710064,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "record_add",
+      "recordId": "mx6mbg8g-ji27b",
+      "heading": "非公開の論文について",
+      "summary": "非公開の論文については、企業との共同研究による論文などがあり、一部は一般の方には見られないように非公開の指定がされています。そのため、システムで検索する場合でも、そうした非公開の論文が勝手に表示されないようにしっかり制限できる管理機能が必要ですね。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 8
+      }
+    },
+    {
+      "t": 1796245710883,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "record_detected",
+      "recordId": "mx6mbg8g-ji27b",
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796245711387,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796245715232,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245716705,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 20,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796245716710,
+      "attempt": 2,
+      "phaseId": "fieldHearing",
+      "type": "phase_advance",
+      "from": "fieldHearing",
+      "to": "devCoordination"
+    },
+    {
+      "t": 1796245716720,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "report",
+      "advancedTo": [
+        "devCoordination"
+      ],
+      "message": "現場の事情もよく分かりました。顧客の希望と現場の実態、両方が見えてきましたね。次は開発側との調整です。エンジニアの田中さんに、実現方法や期間を確認してください。"
+    },
+    {
+      "t": 1796245716721,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 21,
+      "text": "現場の事情もよく分かりました。顧客の希望と現場の実態、両方が見えてきましたね。次は開発側との調整です。エンジニアの田中さんに、実現方法や期間を確認してください。"
+    },
+    {
+      "t": 1796245722171,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245724881,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796245727804,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 0,
+      "text": "エンジニアの田中です。技術面で分からないことがあれば聞いてください。"
+    },
+    {
+      "t": 1796245727805,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 1,
+      "text": "検索システム自体は作れますが、どこまでの機能を入れるかで工数が大きく変わります。"
+    },
+    {
+      "t": 1796245727807,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 2,
+      "text": "要件が固まったら、実現できるかどうか一緒に確認しましょう。"
+    },
+    {
+      "t": 1796245727811,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "intro_finished",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796245761737,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 3,
+      "text": "現場の方からお話を聞きました。このシステムを構築するのに必要な手順、実現方法、期間を教えてください"
+    },
+    {
+      "t": 1796245762764,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 4,
+      "text": "必要な手順や期間は、システムの機能や対象となるデータの範囲がどれくらい決まるかによって変わります。まずは、どのような検索方法や機能が必要か、一つずつ整理していかないと正確なことは言えません。今の段階で、どのような機能を取り入れたいと考えているか教えてもらえますか。"
+    },
+    {
+      "t": 1796245763399,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 4,
+      "itemIds": []
+    },
+    {
+      "t": 1796245773873,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796245833076,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 5,
+      "text": "キーワードやテーマなどで論文の検索をしやすくする。司書さんの論文登録作業の負担を減らす。機能がほしい。です"
+    },
+    {
+      "t": 1796245834381,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 6,
+      "text": "キーワードやテーマで探す基本的な検索システムなら、だいたい二か月程度で作ることができます。ただ、司書さんの登録作業をどこまで楽にしたいかによって、システムに実装する機能や工数が変わってきます。具体的な登録手順やデータがどういう状態にあるかを確認しないと、正確な実現方法はまだ決められません。"
+    },
+    {
+      "t": 1796245835038,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 6,
+      "itemIds": [
+        "devPeriod"
+      ]
+    },
+    {
+      "t": 1796245860454,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx6meo9y-2a0jd",
+      "heading": "エンジニアからの暫定見積もり期間",
+      "summary": "キーワードやテーマで探す基本的な検索システムなら、だいたい二か月程度で作ることができます。ただ、司書さんの登録作業をどこまで楽にしたいかによって、システムに実装する機能や工数が変わってきます。具体的な登録手順やデータがどういう状態にあるかを確認しないと、正確な実現方法はまだ決められません。",
+      "source": {
+        "npcId": "engineer",
+        "messageIndex": 6
+      }
+    },
+    {
+      "t": 1796245861569,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx6meo9y-2a0jd",
+      "itemIds": [
+        "devPeriod"
+      ]
+    },
+    {
+      "t": 1796245884404,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796245884405,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796245886978,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245889205,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 22,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796245889217,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "report",
+      "advancedTo": [],
+      "message": "報告ありがとう。でも、まだ確認できていないことがありそうですね。田中さんに、もう少し話を聞いてみてはどうでしょう。聞いた内容は業務ノートに記録しておいてくださいね。"
+    },
+    {
+      "t": 1796245889218,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 23,
+      "text": "報告ありがとう。でも、まだ確認できていないことがありそうですね。田中さんに、もう少し話を聞いてみてはどうでしょう。聞いた内容は業務ノートに記録しておいてくださいね。"
+    },
+    {
+      "t": 1796245891554,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796245893614,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796245921984,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 7,
+      "text": "職員は2人しかいなく登録作業にさく時間は少ないと言っていました。"
+    },
+    {
+      "t": 1796245923344,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 8,
+      "text": "職員の方が少ないとなると、登録作業をいかにシンプルにするかが重要になりそうですね。例えばExcelなどで作成したデータを一括で取り込めるようにする機能なども考えられますが、データの状態や詳しい運用方法は図書館の現場の方に聞いてみないと分からないですね。"
+    },
+    {
+      "t": 1796245931790,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796245988855,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 9,
+      "text": "職員は、データの入力作業があるそうです。excelの目録頼りに探す、紙媒体のものもあるそうです"
+    },
+    {
+      "t": 1796245990817,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 10,
+      "text": "紙媒体の論文が含まれるとなると、それを検索できるようにするにはスキャンと文字認識の処理が必要になり、件数が多いと工数とコストが大きくなりますね。Excelの目録については、そのデータ構造がどうなっているかを確認しないと、一括取り込みの機能がスムーズに作れるか判断できません。詳しい運用やデータの実態については、図書館の現場にいる方にもっと詳しく聞いてみる必要があると思います。"
+    },
+    {
+      "t": 1796245991912,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 10,
+      "itemIds": [
+        "currentManagement"
+      ]
+    },
+    {
+      "t": 1796246034360,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx6miego-xtyko",
+      "heading": "管理の実態を踏まえた実現方法、コスト予算の深掘り",
+      "summary": "紙媒体の論文が含まれるとなると、それを検索できるようにするにはスキャンと文字認識の処理が必要になり、件数が多いと工数とコストが大きくなりますね。Excelの目録については、そのデータ構造がどうなっているかを確認しないと、一括取り込みの機能がスムーズに作れるか判断できません。詳しい運用やデータの実態については、図書館の現場にいる方にもっと詳しく聞いてみる必要があると思います。",
+      "source": {
+        "npcId": "engineer",
+        "messageIndex": 10
+      }
+    },
+    {
+      "t": 1796246035057,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx6miego-xtyko",
+      "itemIds": []
+    },
+    {
+      "t": 1796246096260,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796246096261,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796246099243,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246100597,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 9,
+      "text": "excelの目録のデータの構造、などこちらでみてもいいですか、それによって一括取り込み機能を追加しようと検討しています。もっと運用の方法やデータの実態について教えてください"
+    },
+    {
+      "t": 1796246101665,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 10,
+      "text": "Excelの目録のデータはタイトルや著者や年度に加えて指導教員の情報が入っていますが、一括で取り込めるかどうかは私には技術的なことが分からないので何とも言えないですね。ただ、データを取り込むにしても、その後の運用で毎日の登録作業が増えてしまうと私たちの業務が回らなくなってしまいます。"
+    },
+    {
+      "t": 1796246102277,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 10,
+      "itemIds": [
+        "currentManagement",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796246134727,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx6mkjwn-emadi",
+      "heading": "excelの目録のデータの構造、などの確認、機能の提案",
+      "summary": "Excelの目録のデータはタイトルや著者や年度に加えて指導教員の情報が入っていますが、一括で取り込めるかどうかは私には技術的なことが分からないので何とも言えないですね。ただ、データを取り込むにしても、その後の運用で毎日の登録作業が増えてしまうと私たちの業務が回らなくなってしまいます。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 10
+      }
+    },
+    {
+      "t": 1796246136010,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246136183,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx6mkjwn-emadi",
+      "itemIds": [
+        "currentManagement",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796246138721,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796246140328,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796246194515,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 11,
+      "text": "タイトル、著者、年度、指導教員の情報が入ってるそうです。その機能はなんとも言えないですが運用で負担が増えて欲しくないそうです"
+    },
+    {
+      "t": 1796246196101,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 12,
+      "text": "タイトルや著者、年度、指導教員といった情報がExcelに入っているのであれば、それらを検索対象にする基本的な検索システムなら二か月程度で作ることができます。ただ、運用での負担を増やしたくないという要望に対してシステムをどう設計するかは、現場の詳しい状況をもっと確認しないと判断できませんね。紙媒体の論文をどう扱うかも含めて、もう少し整理すべきことが残っていると思います。"
+    },
+    {
+      "t": 1796246196848,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 12,
+      "itemIds": [
+        "devPeriod"
+      ]
+    },
+    {
+      "t": 1796246264928,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx6mncdc-qefl9",
+      "heading": "改めて期間、システム設計の問題点を深掘りの是非",
+      "summary": "タイトルや著者、年度、指導教員といった情報がExcelに入っているのであれば、それらを検索対象にする基本的な検索システムなら二か月程度で作ることができます。\nただ、運用での負担を増やしたくないという要望に対してシステムをどう設計するかは、現場の詳しい状況をもっと確認しないと判断できませんね。紙媒体の論文をどう扱うかも含めて、もう少し整理すべきことが残っていると思います。",
+      "source": {
+        "npcId": "engineer",
+        "messageIndex": 12
+      }
+    },
+    {
+      "t": 1796246265936,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx6mncdc-qefl9",
+      "itemIds": [
+        "devPeriod"
+      ]
+    },
+    {
+      "t": 1796246272527,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796246272528,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796246276302,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246292709,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 11,
+      "text": "実際にどうやって登録管理しているのかシステムを利用しているかを１から詳しく教えてください"
+    },
+    {
+      "t": 1796246293815,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 12,
+      "text": "論文の管理は、直近の五年分はPDF化してありますが、それ以前のものは紙のまま保管しています。Excelの目録にはタイトルや著者、年度、指導教員の情報だけを入れていて、問い合わせがあったときは手作業であちこち探しています。職員は二名で他の業務と兼務しながらやっているので、これ以上登録作業が増えると本当に困ってしまうんです。"
+    },
+    {
+      "t": 1796246294904,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 12,
+      "itemIds": [
+        "currentManagement",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796246309511,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx6moarr-e7ptt",
+      "heading": "運用方法",
+      "summary": "論文の管理は、直近の五年分はPDF化してありますが、それ以前のものは紙のまま保管しています。Excelの目録にはタイトルや著者、年度、指導教員の情報だけを入れていて、問い合わせがあったときは手作業であちこち探しています。職員は二名で他の業務と兼務しながらやっているので、これ以上登録作業が増えると本当に困ってしまうんです。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 12
+      }
+    },
+    {
+      "t": 1796246310255,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx6moarr-e7ptt",
+      "itemIds": [
+        "currentManagement",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796246310411,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246313285,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796246317294,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796246372462,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 13,
+      "text": "直近5年分pdf化、それ以外紙、excelには先ほどの情報と問い合わせでは手作業で探しているそうです、2名と他の業務も行っているそうです"
+    },
+    {
+      "t": 1796246374284,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 14,
+      "text": "直近の五年分のデータにPDFがあるなら、それを検索対象に組み込むことは技術的に可能ですが、残りの紙媒体の論文をどう扱うかで工数が大きく変わってきます。手作業で探す負担を減らすためには、紙の論文をどの範囲までシステム化するかをしっかり決める必要がありますが、図書館の詳しい運用実態までは私には分からないので、現場の方により踏み込んで確認したほうがいいですね。"
+    },
+    {
+      "t": 1796246375377,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 14,
+      "itemIds": [
+        "currentManagement",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796246421344,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 15,
+      "text": "あとは残りの紙媒体の扱いということですか"
+    },
+    {
+      "t": 1796246422817,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 16,
+      "text": "紙媒体の論文をスキャンして文字認識を行うにはかなりの工数とコストがかかりますし、そもそもそれをどこまで電子化するのかという判断は私たちだけでは決められません。それに、公開範囲を学内だけに制限するのかどうかも含めて、まだ決まっていないことがたくさんありますね。正確な見積もりや実現方法は、そういった要件がすべて固まってからでないと出せません。"
+    },
+    {
+      "t": 1796246423469,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 16,
+      "itemIds": [
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796246480694,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 17,
+      "text": "紙まで電子化する方向でいいのか  公開範囲の制限聞いてきます"
+    },
+    {
+      "t": 1796246481783,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 18,
+      "text": "はい、そのあたりの要件を現場に確認してきてもらえると、技術的にどう実装するかや具体的な工数の話が進めやすくなります。紙の論文を電子化する場合のコストや、学内アカウントでのログイン連携が必要かどうかなども含めて、また分かったことを教えてください。"
+    },
+    {
+      "t": 1796246482618,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 18,
+      "itemIds": []
+    },
+    {
+      "t": 1796246522911,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 19,
+      "text": "コストは今の論文数などから算出することは可能ですか"
+    },
+    {
+      "t": 1796246524003,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 20,
+      "text": "正確な論文の総数や、紙媒体の正確な割合が分からないと、必要な工数やコストを計算するのは難しいです。まずは図書館の方に、現在の論文の総数や紙の枚数がどれくらいあるのかを確認してきてもらえますか。"
+    },
+    {
+      "t": 1796246524522,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 20,
+      "itemIds": []
+    },
+    {
+      "t": 1796246566280,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796246567395,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796246570687,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246584550,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 13,
+      "text": "正確な論文総数や紙媒体の正確な割合 紙まで電子化する方向でいいのか  について教えてくだしあ"
+    },
+    {
+      "t": 1796246585780,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 14,
+      "text": "正確な論文の総数や、紙媒体がどれくらいあるのかといった細かい内訳については、私の方では正確な把握ができていないのでお答えできません。紙の論文をすべて電子化する方向で進めるべきかどうかについても、私たちの作業負担や方針に関わるところですので、簡単には決められないですね。"
+    },
+    {
+      "t": 1796246586581,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 14,
+      "itemIds": []
+    },
+    {
+      "t": 1796246617333,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 15,
+      "text": "紙の論文を電子化することによって探す手間は省けると思うのですが"
+    },
+    {
+      "t": 1796246618419,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 16,
+      "text": "確かに紙を電子化すれば探す手間自体は省けるかもしれませんが、そもそも紙のままで保管している古い論文をすべてデータ化するとなると、私たちがその作業を行わなければいけないのかどうか不安です。職員二名が他の業務と兼務している現状では、電子化のための準備や日々の登録作業が増えること自体が大きな負担になってしまいます。"
+    },
+    {
+      "t": 1796246619124,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 16,
+      "itemIds": [
+        "operation"
+      ]
+    },
+    {
+      "t": 1796246668693,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 17,
+      "text": "4月の運用開始前に休館の時期を設けてそこで大幅な変更だけを行えばこれからの負担は減ると思うのですが、"
+    },
+    {
+      "t": 1796246669715,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 18,
+      "text": "休館の時期を設けてその間に作業を行ったとしても、日々の登録や運用作業が増えてしまえば、兼務している私たちの負担は変わらず厳しいままです。それに、予算やスケジュールといった全体的な計画に関することは私には分からないので、顧客である山下さんに相談していただけますか。"
+    },
+    {
+      "t": 1796246670250,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 18,
+      "itemIds": [
+        "operation"
+      ]
+    },
+    {
+      "t": 1796246713746,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx6mwyoi-qfd8h",
+      "heading": "鈴木さんのシステム移行に対する負担の懸念",
+      "summary": "休館の時期を設けてその間に作業を行ったとしても、日々の登録や運用作業が増えてしまえば、兼務している私たちの負担は変わらず厳しいままです。それに、予算やスケジュールといった全体的な計画に関することは私には分からないので、顧客である山下さんに相談していただけますか。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 18
+      }
+    },
+    {
+      "t": 1796246714425,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx6mwyoi-qfd8h",
+      "itemIds": [
+        "operation"
+      ]
+    },
+    {
+      "t": 1796246714546,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246717224,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796246724177,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 13,
+      "text": "学内アカウントでのログイン連携が必要か 公開範囲の制限教えてください"
+    },
+    {
+      "t": 1796246725465,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 14,
+      "text": "学内アカウントでのログイン連携が必要かどうかは、私の方ではちょっと分からないんです。それに、学外に公開する範囲の制限についても、著作権や執筆者の同意のことが絡んでくるので、まだどうすればいいか決められない状態なんです。"
+    },
+    {
+      "t": 1796246725914,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "client",
+      "index": 14,
+      "itemIds": []
+    },
+    {
+      "t": 1796246732346,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796246734339,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246735450,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 19,
+      "text": "学内アカウントでのログイン連携が必要か 公開範囲の制限"
+    },
+    {
+      "t": 1796246736504,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 20,
+      "text": "企業との共同研究による論文など、一部は非公開の指定がされているため、閲覧できる人を制限する機能が必要になります。ただ、ログイン連携の仕組みを入れることで私たちの運用管理が複雑にならないか心配ですし、詳しい仕様についてはどう進めるべきかまだ何とも言えません。"
+    },
+    {
+      "t": 1796246737045,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 20,
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796246750647,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx6mxr5j-7k5ng",
+      "heading": "学内アカウントでのログイン連携が必要か 公開範囲の制限",
+      "summary": "企業との共同研究による論文など、一部は非公開の指定がされているため、閲覧できる人を制限する機能が必要になります。ただ、ログイン連携の仕組みを入れることで私たちの運用管理が複雑にならないか心配ですし、詳しい仕様についてはどう進めるべきかまだ何とも言えません。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 20
+      }
+    },
+    {
+      "t": 1796246751287,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx6mxr5j-7k5ng",
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796246751513,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246756639,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796246758213,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796246798001,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 21,
+      "text": "非公開指定があるものは一部制限する必要あり、ログインは運用が複雑にならないか不安だそうです"
+    },
+    {
+      "t": 1796246799222,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 22,
+      "text": "非公開の論文を一部制限する機能や、学内アカウントでのログイン連携を入れるとなると、それぞれ追加の工数や検討が必要になりますね。ログイン機能については追加で一か月程度かかることになりますが、運用が複雑にならないようにどういった仕組みにするかは現場の要望をもう少し詳しく聞いてみる必要があります。正確なコストや実現方法は、そういった制限やログインの要件を含めてすべて決まってからでないと出せません。"
+    },
+    {
+      "t": 1796246799743,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 22,
+      "itemIds": [
+        "devPeriod"
+      ]
+    },
+    {
+      "t": 1796246843363,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx6mzqoz-nfk5m",
+      "heading": "非公開の論文についての対応+1ヶ月とログインについて",
+      "summary": "非公開の論文を一部制限する機能や、学内アカウントでのログイン連携を入れるとなると、それぞれ追加の工数や検討が必要になりますね。ログイン機能については追加で一か月程度かかることになりますが、運用が複雑にならないようにどういった仕組みにするかは現場の要望をもう少し詳しく聞いてみる必要があります。正確なコストや実現方法は、そういった制限やログインの要件を含めてすべて決まってからでないと出せません。",
+      "source": {
+        "npcId": "engineer",
+        "messageIndex": 22
+      }
+    },
+    {
+      "t": 1796246844317,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx6mzqoz-nfk5m",
+      "itemIds": [
+        "devPeriod"
+      ]
+    },
+    {
+      "t": 1796246880466,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796246881764,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796246884505,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246944184,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 21,
+      "text": "今あなたがユーザーからの検索要望に別個対応しているわけですよね、それを図書館の一定の場所にパソコンを配置してそれを元に検索してもらうというのはどうでしょうか"
+    },
+    {
+      "t": 1796246945253,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 22,
+      "text": "現在は論文に関する問い合わせが週に十件ほどあり、私たちが手作業で探して対応しています。図書館に検索用のパソコンを配置する案についても、その機器の管理や、もし不具合が起きたときの対応が増えると他の業務との兼務が難しくなってしまうので、すぐに良いとは言えないですね。"
+    },
+    {
+      "t": 1796246946250,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 22,
+      "itemIds": [
+        "problem",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796246964347,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796246990098,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796246990098,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796246992241,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796246999063,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 15,
+      "text": "正確な論文総数や紙媒体の正確な割合 紙まで電子化する方向でいいでしょうか"
+    },
+    {
+      "t": 1796247000184,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 16,
+      "text": "論文の総数は約15年分で約3,000件ですが、紙媒体の正確な割合については私には分からないので現場の鈴木さんに聞いてみてください。それから、紙まで電子化する方向でいいかと言われても、すぐには判断できないんです。"
+    },
+    {
+      "t": 1796247000655,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "client",
+      "index": 16,
+      "itemIds": [
+        "targetData"
+      ]
+    },
+    {
+      "t": 1796247011929,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 17,
+      "text": "鈴木さんも割合はわからないそうです"
+    },
+    {
+      "t": 1796247013299,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 18,
+      "text": "そうなんですね、鈴木さんでも分からないとなると、どうしたものか困ってしまいますね。私としては、利用者がもっと簡単に論文を探せるようになればいいなと思っているんです。"
+    },
+    {
+      "t": 1796247013939,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "client",
+      "index": 18,
+      "itemIds": []
+    },
+    {
+      "t": 1796247039369,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 19,
+      "text": "開発担当からは割合などがわからないと期間やコストなどの把握ができないそうです"
+    },
+    {
+      "t": 1796247040397,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 20,
+      "text": "そうなのですね。私の方でも正確な割合までは把握できていないので、技術的な実現方法や工数とあわせて、一度エンジニアの皆さんにも相談してみてもらえないでしょうか。"
+    },
+    {
+      "t": 1796247041033,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "client",
+      "index": 20,
+      "itemIds": []
+    },
+    {
+      "t": 1796247058997,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796247061814,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796247082046,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 23,
+      "text": "論文の総数は約15年分で約3,000件だそうですが、正確な紙の論文割合は現場のかた両方わからないそうです"
+    },
+    {
+      "t": 1796247083162,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 24,
+      "text": "十五年分で約三千件という全体の大まかな数字は分かりましたが、紙の論文の正確な割合が分からないとなると、スキャンや文字認識にかかる具体的な工数やコストを算出するのは難しいですね。現場の正確な状況が分からない部分については、これ以上の推測はできないので、さらに詳しく調べられるかどうかは他の方に確認したほうがいいかもしれません。"
+    },
+    {
+      "t": 1796247083815,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 24,
+      "itemIds": []
+    },
+    {
+      "t": 1796247094150,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796247097624,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796247099848,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 24,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796247099855,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "report",
+      "advancedTo": [],
+      "message": "なるほど。例えば「論文の本文まで検索できるようにするには何が必要か」は確認できましたか？ 要件を決めるうえで大事な観点です。誰に聞けば分かりそうか、考えてみてください。"
+    },
+    {
+      "t": 1796247099856,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 25,
+      "text": "なるほど。例えば「論文の本文まで検索できるようにするには何が必要か」は確認できましたか？ 要件を決めるうえで大事な観点です。誰に聞けば分かりそうか、考えてみてください。"
+    },
+    {
+      "t": 1796247111581,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796247160761,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 26,
+      "text": "今正確な論文総数や紙媒体の正確な割合 紙まで電子化する方向でいいのかがうやむやの状態でたらい回し状態で具体的な工数やコスト機関の見積りができていない状態なのですが"
+    },
+    {
+      "t": 1796247161785,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 27,
+      "text": "色々と確認が難しくて悩ましいところですね。正確な件数や紙媒体の扱いについては、もう一度お客様に確認してみるのがよいかもしれません。その上で、分からない技術的な部分は田中さんに相談してみてください。"
+    },
+    {
+      "t": 1796247162443,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "manager",
+      "index": 27,
+      "itemIds": []
+    },
+    {
+      "t": 1796247174173,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 28,
+      "text": "それをしてみたのですが"
+    },
+    {
+      "t": 1796247175130,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 29,
+      "text": "これまでの確認で、まだはっきりしていない部分があるのですね。それでは、もう一度お客様やエンジニアの田中さんと話して、不明な点を整理し直してみましょう。"
+    },
+    {
+      "t": 1796247175747,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "manager",
+      "index": 29,
+      "itemIds": []
+    },
+    {
+      "t": 1796247186116,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796247186117,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796247191578,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796247207793,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 25,
+      "text": "論文の検索についてで本文まで検索するには何が必要でしょうか"
+    },
+    {
+      "t": 1796247209264,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 26,
+      "text": "論文の本文まで検索できるようにするには、PDFのテキスト化が必要になります。ただ、紙媒体の論文の場合はスキャンと文字認識の処理が必要になるため、件数や状態によっては工数がかなり大きくなってしまいますね。"
+    },
+    {
+      "t": 1796247209779,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 26,
+      "itemIds": [
+        "fullTextCost"
+      ]
+    },
+    {
+      "t": 1796247221915,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx6n7usb-p0uzu",
+      "heading": "本文検索について",
+      "summary": "論文の本文まで検索できるようにするには、PDFのテキスト化が必要になります。ただ、紙媒体の論文の場合はスキャンと文字認識の処理が必要になるため、件数や状態によっては工数がかなり大きくなってしまいますね。",
+      "source": {
+        "npcId": "engineer",
+        "messageIndex": 26
+      }
+    },
+    {
+      "t": 1796247222955,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx6n7usb-p0uzu",
+      "itemIds": [
+        "fullTextCost"
+      ]
+    },
+    {
+      "t": 1796247223182,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796247224897,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796247225999,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 30,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796247226005,
+      "attempt": 2,
+      "phaseId": "devCoordination",
+      "type": "phase_advance",
+      "from": "devCoordination",
+      "to": "hearingDone"
+    },
+    {
+      "t": 1796247226014,
+      "attempt": 2,
+      "phaseId": "hearingDone",
+      "type": "report",
+      "advancedTo": [
+        "hearingDone"
+      ],
+      "message": "これで顧客・現場・開発、それぞれの立場から必要な情報が集まりましたね。お疲れさまでした。次は集めた情報を整理して、要件定義書にまとめていきます。"
+    },
+    {
+      "t": 1796247226015,
+      "attempt": 2,
+      "phaseId": "hearingDone",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 31,
+      "text": "これで顧客・現場・開発、それぞれの立場から必要な情報が集まりましたね。お疲れさまでした。次は集めた情報を整理して、要件定義書にまとめていきます。"
+    },
+    {
+      "t": 1796247239051,
+      "attempt": 2,
+      "phaseId": "hearingDone",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796248214521,
+      "attempt": 2,
+      "phaseId": "hearingDone",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796248220074,
+      "attempt": 2,
+      "phaseId": "hearingDone",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796248222672,
+      "attempt": 2,
+      "phaseId": "hearingDone",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796248227440,
+      "attempt": 3,
+      "phaseId": "",
+      "type": "reset"
+    },
+    {
+      "t": 1796248228321,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796248273899,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796248286440,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796248288810,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796248305705,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796248309575,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796248371287,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796248398888,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796248431165,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796316514115,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796316521272,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796316523644,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 0,
+      "text": "ようこそ、VR COMPANYへ。今日からプロジェクトデザイナーとして働いてもらいます。"
+    },
+    {
+      "t": 1796316523646,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 1,
+      "text": "早速ですが、大学から『卒業生の論文を簡単に探せるシステム』の依頼が来ています。"
+    },
+    {
+      "t": 1796316523647,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 2,
+      "text": "まずは会議室にいる顧客の山本さんに話を聞いてみてください。予算と納期も意識してくださいね。"
+    },
+    {
+      "t": 1796316523648,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 3,
+      "text": "聞いた内容は業務ノートに記録すること。何を聞けばいいか迷ったら、いつでも私に進捗を報告・相談してください。"
+    },
+    {
+      "t": 1796316523652,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "intro_finished",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796316523653,
+      "attempt": 3,
+      "phaseId": "orientation",
+      "type": "phase_advance",
+      "from": "orientation",
+      "to": "clientHearing"
+    },
+    {
+      "t": 1796316525427,
+      "attempt": 3,
+      "phaseId": "clientHearing",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796316526960,
+      "attempt": 3,
+      "phaseId": "clientHearing",
+      "type": "phase_advance",
+      "from": "clientHearing",
+      "to": "fieldHearing"
+    },
+    {
+      "t": 1796316526962,
+      "attempt": 3,
+      "phaseId": "fieldHearing",
+      "type": "phase_advance",
+      "from": "fieldHearing",
+      "to": "devCoordination"
+    },
+    {
+      "t": 1796316526963,
+      "attempt": 3,
+      "phaseId": "devCoordination",
+      "type": "phase_advance",
+      "from": "devCoordination",
+      "to": "adjustment"
+    },
+    {
+      "t": 1796316526964,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "trouble",
+      "troubleId": "schedule"
+    },
+    {
+      "t": 1796316530361,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796316615958,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796316618884,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796316620858,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 0,
+      "text": "はじめまして。今日はよろしくお願いします。"
+    },
+    {
+      "t": 1796316620859,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 1,
+      "text": "卒業生の論文がたくさんあるのですが、探すのがとにかく大変で……。"
+    },
+    {
+      "t": 1796316620860,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 2,
+      "text": "もっと簡単に論文を探せるようにしてほしいんです。具体的に何が必要かは、正直まだよく分かっていなくて。"
+    },
+    {
+      "t": 1796316620865,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "intro_finished",
+      "npcId": "client"
+    },
+    {
+      "t": 1796316621981,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 3,
+      "text": "ログイン連携は必要ですか"
+    },
+    {
+      "t": 1796316637893,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 4,
+      "text": "ログイン連携が必要かどうかは、学外の卒業生にも使ってほしいという思いがあるので、少し迷っているところなんです。ただ、学外に公開するかどうかや、著作権の扱いも含めて、論文ごとの扱いは管理している図書館の鈴木さんのほうが詳しいと思います。"
+    },
+    {
+      "t": 1796316640372,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "detected",
+      "npcId": "client",
+      "index": 4,
+      "itemIds": [
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796316654656,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796316657094,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796316658490,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796316659890,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 0,
+      "text": "図書館で論文の管理をしている鈴木です。"
+    },
+    {
+      "t": 1796316659891,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 1,
+      "text": "今は紙の目録とExcelで管理していて、問い合わせが来るたびに手作業で探しています。"
+    },
+    {
+      "t": 1796316659892,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 2,
+      "text": "新しいシステムを入れるなら、登録や更新の手間が増えないようにしてほしいですね。"
+    },
+    {
+      "t": 1796316659896,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "intro_finished",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796316667070,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 3,
+      "text": "ログイン機能必要ですか"
+    },
+    {
+      "t": 1796316691199,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 4,
+      "text": "仕組みや技術のことは分かりませんが、誰が見られるようにするかは、論文を管理している側として気になる点があります。企業との共同研究による論文など、一部は非公開の指定があるものもありますからね。"
+    },
+    {
+      "t": 1796316692924,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 4,
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796316695642,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 5,
+      "text": "気になる点とは"
+    },
+    {
+      "t": 1796316707517,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 6,
+      "text": "非公開の指定がある論文は、企業との共同研究などが該当します。そういった特定の論文を一般の人が見られないように制限できるのかどうか、という点が気になりますね。"
+    },
+    {
+      "t": 1796316708418,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 6,
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796316717755,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "record_add",
+      "recordId": "mx7sle4b-h3da3",
+      "heading": "公開範囲",
+      "summary": "非公開の指定がある論文は、企業との共同研究などが該当します。そういった特定の論文を一般の人が見られないように制限できるのかどうか、という点が気になりますね。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 6
+      }
+    },
+    {
+      "t": 1796316718821,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796316718821,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796316720345,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "record_detected",
+      "recordId": "mx7sle4b-h3da3",
+      "itemIds": [
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796316727245,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796316728388,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "decision_open",
+      "decisionId": "scope"
+    },
+    {
+      "t": 1796316742555,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "decision",
+      "decisionId": "scope",
+      "choices": {
+        "paper": "all",
+        "fullText": "later",
+        "login": "later",
+        "launch": "keep"
+      },
+      "reason": "aassssssssss",
+      "estimate": {
+        "cost": 300,
+        "days": 104,
+        "launchDelayDays": 0,
+        "daysLeft": 121
+      },
+      "preview": "total"
+    },
+    {
+      "t": 1796316742557,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "state_change",
+      "cause": "decision:scope:paper=all,fullText=later,login=later,launch=keep",
+      "changes": {
+        "plannedWorkDays": {
+          "from": null,
+          "to": 104
+        },
+        "budgetEstimate": {
+          "from": null,
+          "to": 300
+        }
+      }
+    },
+    {
+      "t": 1796316742559,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "trouble",
+      "troubleId": "disagreement",
+      "branch": {
+        "id": "confidential",
+        "value": "prepared"
+      },
+      "evidence": {
+        "recorded": true,
+        "heard": true
+      }
+    },
+    {
+      "t": 1796316742560,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "state_change",
+      "cause": "branch:confidential:prepared",
+      "changes": {
+        "risks": {
+          "from": null,
+          "to": {
+            "id": "confidential",
+            "status": "found"
+          }
+        }
+      }
+    },
+    {
+      "t": 1796316742562,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 4,
+      "text": "（判断1の案を伝えた）紙の電子化：全部（約2,000件）／本文検索：後回しにする／ログイン連携：後回しにする／運用開始日：4月1日のまま。理由：aassssssssss"
+    },
+    {
+      "t": 1796316742564,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 5,
+      "text": "分かりました。理由も記録しておきますね。見込みは300万円で、4月1日の運用開始にも間に合う案ですね。もう一つ、公開範囲を決めておく必要があります。山本さんは学外への公開も考えていましたが、鈴木さんの話では、非公開指定の論文があるんでしたね。どうするか、「🧭 判断2を決める」から理由と一緒に伝えてください。"
+    },
+    {
+      "t": 1796316747304,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "decision_open",
+      "decisionId": "publicScope"
+    },
+    {
+      "t": 1796316829168,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "decision",
+      "decisionId": "publicScope",
+      "choices": {
+        "scope": "internal"
+      },
+      "reason": "lっったっっっっっっっっっっl",
+      "estimate": {
+        "cost": 0,
+        "days": 0,
+        "launchDelayDays": 0,
+        "daysLeft": 121
+      },
+      "preview": "total"
+    },
+    {
+      "t": 1796316829172,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "state_change",
+      "cause": "decision:publicScope:scope=internal",
+      "changes": {
+        "clientTrust": {
+          "from": 50,
+          "to": 45
+        },
+        "staffCooperation": {
+          "from": 50,
+          "to": 55
+        }
+      }
+    },
+    {
+      "t": 1796316829173,
+      "attempt": 3,
+      "phaseId": "adjustment",
+      "type": "phase_advance",
+      "from": "adjustment",
+      "to": "policy"
+    },
+    {
+      "t": 1796316829175,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 6,
+      "text": "（判断2の案を伝えた）公開範囲：まずは学内限定で公開する。理由：lっったっっっっっっっっっっl"
+    },
+    {
+      "t": 1796316829178,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 7,
+      "text": "分かりました。公開範囲は「まずは学内限定で公開する」で進めましょう。理由も記録しておきますね。見込みは300万円で、4月1日の運用開始にも間に合う案ですね。判断はこれでそろいました。方針がまとまったら、私に報告してください。"
+    },
+    {
+      "t": 1796316830984,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 8,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796316830991,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "ending",
+      "endingId": "good",
+      "problems": []
+    },
+    {
+      "t": 1796316830993,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "report",
+      "advancedTo": [],
+      "message": "報告ありがとう。予算と期間に収まり、山本さんと鈴木さん、両方の事情をふまえた方針になりましたね。この方針で要件定義書を作っていきましょう。お疲れさまでした。"
+    },
+    {
+      "t": 1796316830993,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 9,
+      "text": "報告ありがとう。予算と期間に収まり、山本さんと鈴木さん、両方の事情をふまえた方針になりましたね。この方針で要件定義書を作っていきましょう。お疲れさまでした。"
+    },
+    {
+      "t": 1796317156396,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796317167971,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796317175977,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796317205949,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true
+    },
+    {
+      "t": 1796317610771,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796317644421,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796317649262,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796317824461,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796317970564,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796317973264,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796317974238,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796317977239,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796317979264,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318002575,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318017295,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318023510,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318026235,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318029247,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318038253,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318041618,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318043454,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318098499,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318106273,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318129237,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318138268,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318170337,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796318173224,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796330321798,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796330324254,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796330355358,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796330418328,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796330443313,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796330453244,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796330459236,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796330461227,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796334938506,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": null,
+      "feedback": "on"
+    },
+    {
+      "t": 1796340068058,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "setting",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": "A",
+      "feedback": "on"
+    },
+    {
+      "t": 1796340068059,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": "A",
+      "feedback": "on"
+    },
+    {
+      "t": 1796340073713,
+      "attempt": 3,
+      "phaseId": "policy",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796340076499,
+      "attempt": 4,
+      "phaseId": "",
+      "type": "reset"
+    },
+    {
+      "t": 1796340076612,
+      "attempt": 4,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": "A",
+      "feedback": "on"
+    },
+    {
+      "t": 1796345886849,
+      "attempt": 4,
+      "phaseId": "orientation",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796345914364,
+      "attempt": 4,
+      "phaseId": "orientation",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796345915971,
+      "attempt": 4,
+      "phaseId": "orientation",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796345918316,
+      "attempt": 5,
+      "phaseId": "",
+      "type": "reset"
+    },
+    {
+      "t": 1796345918729,
+      "attempt": 5,
+      "phaseId": "orientation",
+      "type": "session_start",
+      "difficulty": "normal",
+      "hintsEnabled": true,
+      "group": "A",
+      "feedback": "on"
+    },
+    {
+      "t": 1796345937847,
+      "attempt": 5,
+      "phaseId": "orientation",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796345950163,
+      "attempt": 5,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 0,
+      "text": "ようこそ、VR COMPANYへ。今日からプロジェクトデザイナーとして働いてもらいます。"
+    },
+    {
+      "t": 1796345950165,
+      "attempt": 5,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 1,
+      "text": "早速ですが、大学から『卒業生の論文を簡単に探せるシステム』の依頼が来ています。"
+    },
+    {
+      "t": 1796345950165,
+      "attempt": 5,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 2,
+      "text": "まずは会議室にいる顧客の山本さんに話を聞いてみてください。予算と納期も意識してくださいね。"
+    },
+    {
+      "t": 1796345950166,
+      "attempt": 5,
+      "phaseId": "orientation",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 3,
+      "text": "聞いた内容は業務ノートに記録すること。何を聞けばいいか迷ったら、いつでも私に進捗を報告・相談してください。"
+    },
+    {
+      "t": 1796345950175,
+      "attempt": 5,
+      "phaseId": "orientation",
+      "type": "intro_finished",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796345950176,
+      "attempt": 5,
+      "phaseId": "orientation",
+      "type": "phase_advance",
+      "from": "orientation",
+      "to": "clientHearing"
+    },
+    {
+      "t": 1796345951532,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796345957274,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796345961830,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 0,
+      "text": "はじめまして。今日はよろしくお願いします。"
+    },
+    {
+      "t": 1796345961831,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 1,
+      "text": "卒業生の論文がたくさんあるのですが、探すのがとにかく大変で……。"
+    },
+    {
+      "t": 1796345961832,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 2,
+      "text": "もっと簡単に論文を探せるようにしてほしいんです。具体的に何が必要かは、正直まだよく分かっていなくて。"
+    },
+    {
+      "t": 1796345961895,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "intro_finished",
+      "npcId": "client"
+    },
+    {
+      "t": 1796345990740,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 3,
+      "text": "この論文検索システムについての現状や問題点について教えてください"
+    },
+    {
+      "t": 1796345993149,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 4,
+      "text": "現在は、紙の冊子と図書館が管理するExcelの目録しかないんです。キーワードやテーマで探せなくて、論文がどこにあるか分からないので、図書館に問い合わせが集中して困っています。"
+    },
+    {
+      "t": 1796345993153,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "state_change",
+      "cause": "meeting:question",
+      "changes": {
+        "clientMeetingMinutesUsed": {
+          "from": 0,
+          "to": 3
+        }
+      }
+    },
+    {
+      "t": 1796345997840,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 4,
+      "itemIds": [
+        "currentManagement",
+        "problem"
+      ]
+    },
+    {
+      "t": 1796346040713,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8a1vux-3x9cs",
+      "heading": "管理方法",
+      "summary": "現在は、紙の冊子と図書館が管理するExcelの目録しかないんです。\n紙でexcel目録管理",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 4
+      }
+    },
+    {
+      "t": 1796346048864,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8a1vux-3x9cs",
+      "itemIds": [
+        "currentManagement"
+      ]
+    },
+    {
+      "t": 1796346074010,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8a2lju-flwea",
+      "heading": "困りごと",
+      "summary": "キーワードやテーマで探せなくて、論文がどこにあるか分からないので、図書館に問い合わせが集中して困っています。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 4
+      }
+    },
+    {
+      "t": 1796346074950,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8a2lju-flwea",
+      "itemIds": [
+        "problem"
+      ]
+    },
+    {
+      "t": 1796346075694,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796346077795,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796346084912,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 5,
+      "text": "予算と、納期について教えてください"
+    },
+    {
+      "t": 1796346090618,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 6,
+      "text": "予算は300万円程度を考えているんです。来年4月の新年度から使い始めたいのですが、どうでしょうか。"
+    },
+    {
+      "t": 1796346090623,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "state_change",
+      "cause": "meeting:question",
+      "changes": {
+        "clientMeetingMinutesUsed": {
+          "from": 3,
+          "to": 6
+        }
+      }
+    },
+    {
+      "t": 1796346095633,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 6,
+      "itemIds": [
+        "budget",
+        "deadline"
+      ]
+    },
+    {
+      "t": 1796346116426,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8a3ia2-r7cwp",
+      "heading": "予算と、期間",
+      "summary": "予算は300万円程度を考えているんです。来年4月の新年度から使い始めたいのですが、どうでしょうか。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 6
+      }
+    },
+    {
+      "t": 1796346121849,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8a3ia2-r7cwp",
+      "itemIds": [
+        "budget",
+        "deadline"
+      ]
+    },
+    {
+      "t": 1796346161709,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796346165525,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796346166695,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 4,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796346166698,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "report",
+      "advancedTo": [],
+      "message": "報告ありがとう。でも、まだ確認できていないことがありそうですね。山本さんに、もう少し話を聞いてみてはどうでしょう。聞いた内容は業務ノートに記録しておいてくださいね。"
+    },
+    {
+      "t": 1796346166698,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 5,
+      "text": "報告ありがとう。でも、まだ確認できていないことがありそうですね。山本さんに、もう少し話を聞いてみてはどうでしょう。聞いた内容は業務ノートに記録しておいてくださいね。"
+    },
+    {
+      "t": 1796346176622,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 6,
+      "text": "他にどんなことを聞けばいいでしょうか"
+    },
+    {
+      "t": 1796346183086,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 7,
+      "text": "そうですね、卒業生の論文を探せるシステムという依頼ですから、実際にどのような機能が求められているのか、詳しい使い方を尋ねてみるといいですよ。山本さんの部署や、普段の業務について聞いてみるのも大切ですね。"
+    },
+    {
+      "t": 1796346186364,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "manager",
+      "index": 7,
+      "itemIds": []
+    },
+    {
+      "t": 1796346228856,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796346232308,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796346239937,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 7,
+      "text": "利用者とあって欲しい機能とかありますか"
+    },
+    {
+      "t": 1796346242925,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 8,
+      "text": "主な利用者は先行研究を探す在学生と、指導に使う教員です。将来的には卒業生にも使ってほしいと思っています。一番の目的は、キーワードやテーマで論文を探せるようにすることです。"
+    },
+    {
+      "t": 1796346242932,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "state_change",
+      "cause": "meeting:question",
+      "changes": {
+        "clientMeetingMinutesUsed": {
+          "from": 6,
+          "to": 9
+        }
+      }
+    },
+    {
+      "t": 1796346251252,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 8,
+      "itemIds": [
+        "users"
+      ]
+    },
+    {
+      "t": 1796346256427,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8a6iaz-3mglz",
+      "heading": "利用者",
+      "summary": "先行研究を探す在学生と、指導に使う教員",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 8
+      }
+    },
+    {
+      "t": 1796346260467,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8a6iaz-3mglz",
+      "itemIds": [
+        "users"
+      ]
+    },
+    {
+      "t": 1796346307744,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8a7lwg-ihpgu",
+      "heading": "利用者希望",
+      "summary": "主な利用者は先行研究を探す在学生と、指導に使う教員です。将来的には卒業生にも使ってほしいと思っています。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 8
+      }
+    },
+    {
+      "t": 1796346315170,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8a7lwg-ihpgu",
+      "itemIds": [
+        "users"
+      ]
+    },
+    {
+      "t": 1796346316775,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 9,
+      "text": "他に欲しい機能はありますか"
+    },
+    {
+      "t": 1796346318509,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 10,
+      "text": "論文の本文まで検索できるのは、あればうれしい程度です。それと、紙の論文を電子化するかどうかは費用次第で決めたいので、選択肢ごとの費用と期間を出してもらえれば、こちらで判断します。"
+    },
+    {
+      "t": 1796346318517,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "state_change",
+      "cause": "meeting:question",
+      "changes": {
+        "clientMeetingMinutesUsed": {
+          "from": 9,
+          "to": 12
+        }
+      }
+    },
+    {
+      "t": 1796346326104,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 10,
+      "itemIds": [
+        "fullTextCost"
+      ]
+    },
+    {
+      "t": 1796346360527,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8a8qmn-1csii",
+      "heading": "検索方法について",
+      "summary": "キーワード検索、論文の本文まで検索できるのは、あればうれしい程度です。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 10
+      }
+    },
+    {
+      "t": 1796346361687,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8a8qmn-1csii",
+      "itemIds": []
+    },
+    {
+      "t": 1796346386994,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8a9b1u-do99u",
+      "heading": "方針",
+      "summary": "それと、紙の論文を電子化するかどうかは費用次第で決めたいので、選択肢ごとの費用と期間を出してもらえれば、こちらで判断します。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 10
+      }
+    },
+    {
+      "t": 1796346387795,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796346393175,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8a9b1u-do99u",
+      "itemIds": []
+    },
+    {
+      "t": 1796346413445,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796346414863,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796346418267,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796346437364,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 8,
+      "text": "他にどんなこと聞けばいいのでしょうか"
+    },
+    {
+      "t": 1796346438487,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 9,
+      "text": "そうですね、まずは誰がこのシステムを使うのかという点や、いつまでに使い始めたいのかという時期について確認しておくといいですよ。山本さんに詳しく聞いてみてくださいね。"
+    },
+    {
+      "t": 1796346445274,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "manager",
+      "index": 9,
+      "itemIds": [
+        "users",
+        "deadline"
+      ]
+    },
+    {
+      "t": 1796346466429,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796346557352,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 10,
+      "text": "利用者、来年の4月からということは聞きました"
+    },
+    {
+      "t": 1796346560709,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 11,
+      "text": "利用者と来年4月という時期が分かったのですね。それなら、次は予算についても山本さんに確認しておくといいかもしれませんよ。"
+    },
+    {
+      "t": 1796346564393,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "manager",
+      "index": 11,
+      "itemIds": [
+        "deadline"
+      ]
+    },
+    {
+      "t": 1796346603131,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8adxtn-9j1ao",
+      "heading": "開始期間",
+      "summary": "利用者と来年4月という時期が分かったのですね。",
+      "source": {
+        "npcId": "manager",
+        "messageIndex": 11
+      }
+    },
+    {
+      "t": 1796346607881,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 12,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796346607888,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "report",
+      "advancedTo": [],
+      "message": "なるほど。例えば「どんな論文を、どれくらいの量扱うのか」や「誰に公開するのか（学内だけか、学外もか）」は確認できましたか？ 要件を決めるうえで大事な観点です。誰に聞けば分かりそうか、考えてみてください。"
+    },
+    {
+      "t": 1796346607888,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 13,
+      "text": "なるほど。例えば「どんな論文を、どれくらいの量扱うのか」や「誰に公開するのか（学内だけか、学外もか）」は確認できましたか？ 要件を決めるうえで大事な観点です。誰に聞けば分かりそうか、考えてみてください。"
+    },
+    {
+      "t": 1796346610208,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8adxtn-9j1ao",
+      "itemIds": [
+        "deadline"
+      ]
+    },
+    {
+      "t": 1796346646247,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796346646248,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796346650098,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796346651942,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 11,
+      "text": "論文の量、公開範囲学内だけか、学外もか）"
+    },
+    {
+      "t": 1796346655542,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 12,
+      "text": "対象は卒業論文と修士論文で、約15年分・約3,000件あるんです。学外に公開するかどうかは迷っていて、著作権や執筆者本人の同意の扱いがよく分かっていません。"
+    },
+    {
+      "t": 1796346655551,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "state_change",
+      "cause": "meeting:question",
+      "changes": {
+        "clientMeetingMinutesUsed": {
+          "from": 12,
+          "to": 15
+        }
+      }
+    },
+    {
+      "t": 1796346657986,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 12,
+      "itemIds": [
+        "targetData",
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796346682214,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8afmue-f3dij",
+      "heading": "データ量",
+      "summary": "対象は卒業論文と修士論文で、約15年分・約3,000件あるんです。",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 12
+      }
+    },
+    {
+      "t": 1796346685591,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8afmue-f3dij",
+      "itemIds": [
+        "targetData"
+      ]
+    },
+    {
+      "t": 1796346698974,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 13,
+      "text": "紙と電子の割合を教えてください"
+    },
+    {
+      "t": 1796346701405,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 14,
+      "text": "紙の論文の件数や割合は自分では分からないんです。それについては図書館の鈴木さんが詳しいので、そちらに聞いてみるといいと思います。"
+    },
+    {
+      "t": 1796346701407,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "state_change",
+      "cause": "meeting:question",
+      "changes": {
+        "clientMeetingMinutesUsed": {
+          "from": 15,
+          "to": 18
+        }
+      }
+    },
+    {
+      "t": 1796346703350,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "detected",
+      "npcId": "client",
+      "index": 14,
+      "itemIds": []
+    },
+    {
+      "t": 1796346712013,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_add",
+      "recordId": "mx8ag9u5-uqm4d",
+      "heading": "公開範囲について",
+      "summary": "学外に公開するかどうかは迷っていて、著作権や執筆者本人の同意の扱いがよく分かって",
+      "source": {
+        "npcId": "client",
+        "messageIndex": 14
+      }
+    },
+    {
+      "t": 1796346713530,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796346714487,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "record_detected",
+      "recordId": "mx8ag9u5-uqm4d",
+      "itemIds": [
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796346716538,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796346717697,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 14,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796346717701,
+      "attempt": 5,
+      "phaseId": "clientHearing",
+      "type": "phase_advance",
+      "from": "clientHearing",
+      "to": "fieldHearing"
+    },
+    {
+      "t": 1796346717708,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "report",
+      "advancedTo": [
+        "fieldHearing"
+      ],
+      "message": "顧客の要望がだいぶ見えてきましたね。ただ、実際に論文を管理しているのは図書館です。次は現場の鈴木さんに、今の業務の様子を聞いてみてください。"
+    },
+    {
+      "t": 1796346717708,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 15,
+      "text": "顧客の要望がだいぶ見えてきましたね。ただ、実際に論文を管理しているのは図書館です。次は現場の鈴木さんに、今の業務の様子を聞いてみてください。"
+    },
+    {
+      "t": 1796346721947,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796346725080,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796346727481,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 0,
+      "text": "図書館で論文の管理をしている鈴木です。"
+    },
+    {
+      "t": 1796346727482,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 1,
+      "text": "今は紙の目録とExcelで管理していて、問い合わせが来るたびに手作業で探しています。"
+    },
+    {
+      "t": 1796346727483,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 2,
+      "text": "新しいシステムを入れるなら、登録や更新の手間が増えないようにしてほしいですね。"
+    },
+    {
+      "t": 1796346727487,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "intro_finished",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796346748823,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 3,
+      "text": "今の業務の内容について教えてください、実態や問題点について教えてください"
+    },
+    {
+      "t": 1796346751486,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 4,
+      "text": "論文に関する問い合わせは週に10件ほどあって、そのたびに手作業で探しているので大変です。論文管理は職員2名が他の業務と兼務しているので、これ以上作業が増えると回らないのが実態ですね。"
+    },
+    {
+      "t": 1796346754424,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 4,
+      "itemIds": [
+        "problem",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796346767897,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "record_add",
+      "recordId": "mx8ahgyh-mggsk",
+      "heading": "実態、問題",
+      "summary": "論文に関する問い合わせは週に10件ほどあって、そのたびに手作業で探しているので大変です。論文管理は職員2名が他の業務と兼務しているので、これ以上作業が増えると回らないのが実態ですね。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 4
+      }
+    },
+    {
+      "t": 1796346769915,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796346770324,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "record_detected",
+      "recordId": "mx8ahgyh-mggsk",
+      "itemIds": [
+        "problem",
+        "operation"
+      ]
+    },
+    {
+      "t": 1796346773254,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796346775181,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 16,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796346775184,
+      "attempt": 5,
+      "phaseId": "fieldHearing",
+      "type": "phase_advance",
+      "from": "fieldHearing",
+      "to": "devCoordination"
+    },
+    {
+      "t": 1796346775191,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "report",
+      "advancedTo": [
+        "devCoordination"
+      ],
+      "message": "現場の事情もよく分かりました。顧客の希望と現場の実態、両方が見えてきましたね。次は開発側との調整です。エンジニアの田中さんに、実現方法や期間を確認してください。"
+    },
+    {
+      "t": 1796346775192,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 17,
+      "text": "現場の事情もよく分かりました。顧客の希望と現場の実態、両方が見えてきましたね。次は開発側との調整です。エンジニアの田中さんに、実現方法や期間を確認してください。"
+    },
+    {
+      "t": 1796346778749,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796346783153,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796346785215,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 0,
+      "text": "エンジニアの田中です。技術面で分からないことがあれば聞いてください。"
+    },
+    {
+      "t": 1796346785217,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 1,
+      "text": "検索システム自体は作れますが、どこまでの機能を入れるかで工数が大きく変わります。"
+    },
+    {
+      "t": 1796346785218,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 2,
+      "text": "要件が固まったら、実現できるかどうか一緒に確認しましょう。"
+    },
+    {
+      "t": 1796346785221,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "intro_finished",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796346874401,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 3,
+      "text": "現場の担当の方にヒアリングをしてキーワード検索、などの基本機能に加えて、本文検索ができたら望ましいと山本さんから、登録作業に時間を割かれると通常業務に支障が出るとのことでそれらの作業を簡略化したいそうです。それを踏まえて実現方法や期間について教えてください"
+    },
+    {
+      "t": 1796346875799,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 4,
+      "text": "キーワード検索などの基本的な検索システムなら2か月程度で作れますが、論文本文の全文検索にはPDFのテキスト化が必要です。紙の論文はスキャンと文字認識が必要になるため、件数が多いと工数とコストが大きくなります。そのあたりの対象データをどうするか教えてもらえますか。"
+    },
+    {
+      "t": 1796346880935,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 4,
+      "itemIds": [
+        "fullTextCost"
+      ]
+    },
+    {
+      "t": 1796346894365,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx8ak6jh-sr6rm",
+      "heading": "キーワード期間",
+      "summary": "キーワード検索などの基本的な検索システムなら2か月程度で作れますが、論文本文の全文検索にはPDFのテキスト化が必要です。紙の論文はスキャンと文字認識が必要になるため、件数が多いと工数とコストが大きくなります。そのあたりの対象データをどうするか教えてもらえますか。",
+      "source": {
+        "npcId": "engineer",
+        "messageIndex": 4
+      }
+    },
+    {
+      "t": 1796346895365,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx8ak6jh-sr6rm",
+      "itemIds": [
+        "fullTextCost"
+      ]
+    },
+    {
+      "t": 1796346928555,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 5,
+      "text": "pdf化に3000枚を電子化するのにどれくらいの時間がかかるでしょうか後予算も"
+    },
+    {
+      "t": 1796346934984,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 6,
+      "text": "ローテーションの件や詳しい電子化の予算については、私には分からないので営業の担当者にも確認しておくといいですよ。"
+    },
+    {
+      "t": 1796346937137,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 6,
+      "itemIds": []
+    },
+    {
+      "t": 1796346959150,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796346963245,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796347019702,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 15,
+      "text": "excelデータの種類などについて教えてください"
+    },
+    {
+      "t": 1796347022519,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 16,
+      "text": "Excelデータの種類についてですね。図書館が管理しているものなのですが、詳しいことは自分ではよく分からないんです。現場の鈴木さんに聞いてみると分かるかもしれません。"
+    },
+    {
+      "t": 1796347024032,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "client",
+      "index": 16,
+      "itemIds": []
+    },
+    {
+      "t": 1796347029532,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796347032476,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796347033546,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 5,
+      "text": "Excelデータの種類についてですね"
+    },
+    {
+      "t": 1796347039230,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 6,
+      "text": "Excelの目録に入っているのは、タイトルと著者と年度と指導教員だけですね。要旨やキーワードは入っていません。"
+    },
+    {
+      "t": 1796347041379,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 6,
+      "itemIds": [
+        "currentManagement"
+      ]
+    },
+    {
+      "t": 1796347048450,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx8anhfm-m4ufd",
+      "heading": "データの種類",
+      "summary": "Excelの目録に入っているのは、タイトルと著者と年度と指導教員だけですね。要旨やキーワードは入っていません。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 6
+      }
+    },
+    {
+      "t": 1796347049250,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796347051992,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796347054082,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx8anhfm-m4ufd",
+      "itemIds": [
+        "currentManagement"
+      ]
+    },
+    {
+      "t": 1796347063137,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 7,
+      "text": "対象データには本文は含まれていませんでした"
+    },
+    {
+      "t": 1796347065599,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 8,
+      "text": "タイトルや著者、年度、キーワードで探す基本的な検索システムなら2か月程度で作れます。正確な見積もりは要件が決まってから出せるので、まずは公開範囲などを整理していきましょう。"
+    },
+    {
+      "t": 1796347068303,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 8,
+      "itemIds": [
+        "devPeriod"
+      ]
+    },
+    {
+      "t": 1796347105047,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 9,
+      "text": "公開範囲は山本様に聞いてもわからないそうです"
+    },
+    {
+      "t": 1796347107919,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 10,
+      "text": "ログイン連携が必要かどうかは、誰にどの論文を見せてよいかで決まります。論文の扱いは、管理している図書館側にも確認しておくといいですよ。"
+    },
+    {
+      "t": 1796347110420,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 10,
+      "itemIds": []
+    },
+    {
+      "t": 1796347112517,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796347117517,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796347124071,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 7,
+      "text": "論文の公開範囲について聞いてもいいですか"
+    },
+    {
+      "t": 1796347129856,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 8,
+      "text": "仕組みや技術のことは分からないのですが、ただ、誰が見られるようにするかは、論文を管理している側として気になる点があります。"
+    },
+    {
+      "t": 1796347134637,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 8,
+      "itemIds": []
+    },
+    {
+      "t": 1796347144037,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 9,
+      "text": "詳しく教えてください"
+    },
+    {
+      "t": 1796347146346,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 10,
+      "text": "企業との共同研究による論文など、一部は非公開指定があるんです。外部の方には見せられないものも混ざっているので、そのあたりの管理はどうなるのか気になっています。"
+    },
+    {
+      "t": 1796347151364,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 10,
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796347174070,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 11,
+      "text": "そこは限定するログイン機能と結びつけていく必要がありそうですね"
+    },
+    {
+      "t": 1796347178088,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 12,
+      "text": "ログインの仕組みや技術的なことは私には分からないですね。それに、卒業生の連絡先は図書館では管理していないんですよ。"
+    },
+    {
+      "t": 1796347180766,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 12,
+      "itemIds": []
+    },
+    {
+      "t": 1796347187251,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx8aqgj7-lqopm",
+      "heading": "公開範囲",
+      "summary": "企業との共同研究による論文など、一部は非公開指定があるんです。外部の方には見せられないものも混ざっているので、そのあたりの管理はどうなるのか気になっています。",
+      "source": {
+        "npcId": "staff",
+        "messageIndex": 10
+      }
+    },
+    {
+      "t": 1796347188034,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796347190272,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx8aqgj7-lqopm",
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796347191160,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796347208642,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 11,
+      "text": "聞いてみました"
+    },
+    {
+      "t": 1796347215155,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 12,
+      "text": "図書館にはどんなことを確認できたでしょうか。必要な情報が分かれば、それをもとに進められるかを考えていきましょう。"
+    },
+    {
+      "t": 1796347218534,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 12,
+      "itemIds": []
+    },
+    {
+      "t": 1796347221919,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "notebook_open"
+    },
+    {
+      "t": 1796347237275,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 13,
+      "text": "企業との共同研究による論文など、一部は非公開指定があるんです。外部の方には見せられないものも混ざっていることを心配してました"
+    },
+    {
+      "t": 1796347242812,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 14,
+      "text": "学内アカウントでのログイン連携を追加すれば、アクセス制限をかけることができます。ただ、その連携には追加で1か月程度かかることになります。"
+    },
+    {
+      "t": 1796347251204,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 14,
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796347255818,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx8arxfu-00bsp",
+      "heading": "追加期間",
+      "summary": "学内アカウントでのログイン連携を追加すれば、アクセス制限をかけることができます。ただ、その連携には追加で1か月程度かかることになります。",
+      "source": {
+        "npcId": "engineer",
+        "messageIndex": 14
+      }
+    },
+    {
+      "t": 1796347259446,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx8arxfu-00bsp",
+      "itemIds": []
+    },
+    {
+      "t": 1796347270292,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 15,
+      "text": "ということは合計の予算と期間はどれくらいでしょうか"
+    },
+    {
+      "t": 1796347272152,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 16,
+      "text": "タイトルや著者、年度、キーワードで探す基本の検索システムはおよそ200万円で2か月かかり、学内アカウントでのログイン連携は追加でおよそ50万円と1か月かかります。単純に足すと、およそ250万円で3か月かかりますが、期間は並行して進められる部分もあるので長めの見積もりになりますね。"
+    },
+    {
+      "t": 1796347293497,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 16,
+      "itemIds": [
+        "budget",
+        "devPeriod"
+      ]
+    },
+    {
+      "t": 1796347307509,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "player",
+      "index": 17,
+      "text": "最悪を想定するとどれくらいでしょうか"
+    },
+    {
+      "t": 1796347309016,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "engineer",
+      "speaker": "npc",
+      "index": 18,
+      "text": "開発の後にテストと受け入れ確認でおよそ2週間かかるので、それも含めて考えておくといいですよ。正確な見積もりは公開範囲などの要件がすべて決まってから出せるので、引き続き整理を進めていきましょう。"
+    },
+    {
+      "t": 1796347311579,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "detected",
+      "npcId": "engineer",
+      "index": 18,
+      "itemIds": [
+        "devPeriod"
+      ]
+    },
+    {
+      "t": 1796347354774,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx8au1sm-nkrhe",
+      "heading": "期間",
+      "summary": "開発の後にテストと受け入れ確認でおよそ2週間かかるので、それも含めて考えておくといいですよ。正確な見積もりは公開範囲などの要件がすべて決まってから出せるので、引き続き整理を進めていきましょう。",
+      "source": {
+        "npcId": "engineer",
+        "messageIndex": 18
+      }
+    },
+    {
+      "t": 1796347356216,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_detected",
+      "recordId": "mx8au1sm-nkrhe",
+      "itemIds": []
+    },
+    {
+      "t": 1796347359875,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "record_add",
+      "recordId": "mx8au5qb-rd6g6",
+      "heading": "期間",
+      "summary": "タイトルや著者、年度、キーワードで探す基本の検索システムはおよそ200万円で2か月かかり、学内アカウントでのログイン連携は追加でおよそ50万円と1か月かかります。単純に足すと、およそ250万円で3か月かかりますが、期間は並行して進められる部分もあるので長めの見積もりになりますね。",
+      "source": {
+        "npcId": "engineer",
+        "messageIndex": 16
+      }
+    },
+    {
+      "t": 1796347360787,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_close",
+      "npcId": "engineer"
+    },
+    {
+      "t": 1796347360788,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "notebook_close"
+    },
+    {
+      "t": 1796347363244,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796347364872,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 18,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796347364882,
+      "attempt": 5,
+      "phaseId": "devCoordination",
+      "type": "phase_advance",
+      "from": "devCoordination",
+      "to": "adjustment"
+    },
+    {
+      "t": 1796347364890,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "trouble",
+      "troubleId": "schedule"
+    },
+    {
+      "t": 1796347364898,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "report",
+      "advancedTo": [
+        "adjustment"
+      ],
+      "message": "これで顧客・現場・開発、それぞれの立場から必要な情報が集まりましたね。お疲れさまでした。ただ、ここで問題があります。田中さんの概算を全部足すと、予算の300万円も、4月1日の運用開始も超えてしまいます。全部は入りません。何を入れて何を後回しにするか、あなたの案を決めて、理由と一緒に私に伝えてください。"
+    },
+    {
+      "t": 1796347364899,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 19,
+      "text": "これで顧客・現場・開発、それぞれの立場から必要な情報が集まりましたね。お疲れさまでした。ただ、ここで問題があります。田中さんの概算を全部足すと、予算の300万円も、4月1日の運用開始も超えてしまいます。全部は入りません。何を入れて何を後回しにするか、あなたの案を決めて、理由と一緒に私に伝えてください。"
+    },
+    {
+      "t": 1796347368153,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "decision_open",
+      "decisionId": "scope"
+    },
+    {
+      "t": 1796347372244,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "record_detected",
+      "recordId": "mx8au5qb-rd6g6",
+      "itemIds": [
+        "budget"
+      ]
+    },
+    {
+      "t": 1796347388689,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "talk_close",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796347391729,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "talk_open",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796347429357,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "player",
+      "index": 13,
+      "text": "ログイン機能について導入すると期間が余計にかかってしまうので公開範囲については学内のみにしておくことにしてもいいでしょうか"
+    },
+    {
+      "t": 1796347433081,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "staff",
+      "speaker": "npc",
+      "index": 14,
+      "text": "開発期間や費用のことは私には分からないので、そちらは顧客の山本さんに相談していただけますか。それと、学内のみにするとしても、先ほどお話しした非公開指定の論文についてはどう扱うのかという心配があります。"
+    },
+    {
+      "t": 1796347438110,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "detected",
+      "npcId": "staff",
+      "index": 14,
+      "itemIds": [
+        "confidential"
+      ]
+    },
+    {
+      "t": 1796347442226,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "talk_close",
+      "npcId": "staff"
+    },
+    {
+      "t": 1796347446589,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "talk_open",
+      "npcId": "client"
+    },
+    {
+      "t": 1796347459776,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 17,
+      "text": "ログイン機能について導入すると期間が余計にかかってしまうので公開範囲については学内のみにしておくことにしてもいいでしょうか、そうしないと開始１ヶ月遅れてしまいます"
+    },
+    {
+      "t": 1796347463083,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 18,
+      "text": "学外に公開するかどうかは、著作権や執筆者本人の同意の扱いなどもあり、まだ迷っているところなんです。論文ごとの扱いは、管理している図書館の鈴木さんのほうが詳しいと思います。"
+    },
+    {
+      "t": 1796347467430,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "detected",
+      "npcId": "client",
+      "index": 18,
+      "itemIds": [
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796347477202,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 19,
+      "text": "鈴木さんも迷っていました"
+    },
+    {
+      "t": 1796347482427,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 20,
+      "text": "そうなんですね、図書館の鈴木さんも迷っていましたか。学外に公開するかどうかは、著作権や執筆者本人の同意の扱いなどもあり、自分もどうすればいいか悩ましいところなんです。"
+    },
+    {
+      "t": 1796347487690,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "detected",
+      "npcId": "client",
+      "index": 20,
+      "itemIds": [
+        "publicScope"
+      ]
+    },
+    {
+      "t": 1796347495649,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 21,
+      "text": "とりあえず最低限の公開範囲で学内のみにしたいと思います"
+    },
+    {
+      "t": 1796347496763,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 22,
+      "text": "学内のみにするというのは一つの考え方かもしれませんね。ただ、自分としても著作権や執筆者本人の同意の扱いについてまだよく分かっていない部分があるんです。論文ごとの扱いは、管理している図書館の鈴木さんのほうが詳しいと思います。"
+    },
+    {
+      "t": 1796347497803,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "detected",
+      "npcId": "client",
+      "index": 22,
+      "itemIds": []
+    },
+    {
+      "t": 1796347517866,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "player",
+      "index": 23,
+      "text": "また追加で実装できる機会にやりましょう"
+    },
+    {
+      "t": 1796347519115,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "client",
+      "speaker": "npc",
+      "index": 24,
+      "text": "追加で実装できる機会にするというお話ですね。どのような形にするのがよいか、こちらでも考えてみますね。"
+    },
+    {
+      "t": 1796347520553,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "detected",
+      "npcId": "client",
+      "index": 24,
+      "itemIds": []
+    },
+    {
+      "t": 1796347521406,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "talk_close",
+      "npcId": "client"
+    },
+    {
+      "t": 1796347524800,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "talk_open",
+      "npcId": "manager"
+    },
+    {
+      "t": 1796347526055,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "decision_open",
+      "decisionId": "scope"
+    },
+    {
+      "t": 1796347592663,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "decision",
+      "decisionId": "scope",
+      "choices": {
+        "paper": "all",
+        "fullText": "later",
+        "login": "later",
+        "launch": "keep"
+      },
+      "reason": "本文検索はあって欲しい程度、ログインまで入れてしまうと予算が超えてしまうため、図書館の人の負担を少しでも減らしたいと思った",
+      "estimate": {
+        "cost": 300,
+        "days": 104,
+        "launchDelayDays": 0,
+        "daysLeft": 121
+      },
+      "preview": "total"
+    },
+    {
+      "t": 1796347592671,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "state_change",
+      "cause": "decision:scope:paper=all,fullText=later,login=later,launch=keep",
+      "changes": {
+        "plannedWorkDays": {
+          "from": null,
+          "to": 104
+        },
+        "budgetEstimate": {
+          "from": null,
+          "to": 300
+        }
+      }
+    },
+    {
+      "t": 1796347592682,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "trouble",
+      "troubleId": "disagreement",
+      "branch": {
+        "id": "confidential",
+        "value": "prepared"
+      },
+      "evidence": {
+        "recorded": true,
+        "heard": true
+      }
+    },
+    {
+      "t": 1796347592689,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "state_change",
+      "cause": "branch:confidential:prepared",
+      "changes": {
+        "risks": {
+          "from": null,
+          "to": {
+            "id": "confidential",
+            "status": "found"
+          }
+        }
+      }
+    },
+    {
+      "t": 1796347592699,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 20,
+      "text": "（判断1の案を伝えた）紙の電子化：全部（約2,000件）／本文検索：後回しにする／ログイン連携：後回しにする／運用開始日：4月1日のまま。理由：本文検索はあって欲しい程度、ログインまで入れてしまうと予算が超えてしまうため、図書館の人の負担を少しでも減らしたいと思った"
+    },
+    {
+      "t": 1796347592707,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 21,
+      "text": "分かりました。理由も記録しておきますね。見込みは300万円で、4月1日の運用開始にも間に合う案ですね。もう一つ、公開範囲を決めておく必要があります。山本さんは学外への公開も考えていましたが、鈴木さんの話では、非公開指定の論文があるんでしたね。どうするか、「🧭 判断2を決める」から理由と一緒に伝えてください。"
+    },
+    {
+      "t": 1796347600142,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "decision_open",
+      "decisionId": "publicScope"
+    },
+    {
+      "t": 1796347634825,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "decision",
+      "decisionId": "publicScope",
+      "choices": {
+        "scope": "internal"
+      },
+      "reason": "予算を検討した結果学内限定の方がいいと思いました",
+      "estimate": {
+        "cost": 0,
+        "days": 0,
+        "launchDelayDays": 0,
+        "daysLeft": 121
+      },
+      "preview": "total"
+    },
+    {
+      "t": 1796347634844,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "state_change",
+      "cause": "decision:publicScope:scope=internal",
+      "changes": {
+        "clientTrust": {
+          "from": 50,
+          "to": 45
+        },
+        "staffCooperation": {
+          "from": 50,
+          "to": 55
+        }
+      }
+    },
+    {
+      "t": 1796347634866,
+      "attempt": 5,
+      "phaseId": "adjustment",
+      "type": "phase_advance",
+      "from": "adjustment",
+      "to": "policy"
+    },
+    {
+      "t": 1796347634880,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 22,
+      "text": "（判断2の案を伝えた）公開範囲：まずは学内限定で公開する。理由：予算を検討した結果学内限定の方がいいと思いました"
+    },
+    {
+      "t": 1796347634890,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 23,
+      "text": "分かりました。公開範囲は「まずは学内限定で公開する」で進めましょう。理由も記録しておきますね。見込みは300万円で、4月1日の運用開始にも間に合う案ですね。判断はこれでそろいました。決めた内容をもとに、要件定義書をまとめて私に提出してください。要件一覧とスケジュールの表は、判断の内容から下書きを用意しておきます。"
+    },
+    {
+      "t": 1796347638222,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 24,
+      "text": "（進捗を報告し、次に何をすべきか相談した）"
+    },
+    {
+      "t": 1796347638228,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "report",
+      "advancedTo": [],
+      "message": "判断した内容をもとに、要件定義書をまとめてください。「📄 要件定義書を作る」から作れます。要件一覧とスケジュールの表は下書きを用意してあるので、目的・利用者・優先度・リスクを書いてくださいね。"
+    },
+    {
+      "t": 1796347638229,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 25,
+      "text": "判断した内容をもとに、要件定義書をまとめてください。「📄 要件定義書を作る」から作れます。要件一覧とスケジュールの表は下書きを用意してあるので、目的・利用者・優先度・リスクを書いてくださいね。"
+    },
+    {
+      "t": 1796347641757,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "deliverable_open",
+      "deliverableId": "requirementsDoc"
+    },
+    {
+      "t": 1796347791065,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "deliverable",
+      "deliverableId": "requirementsDoc",
+      "content": {
+        "purpose": "論文検索システムがexcel目録管理のみで検索して対応までに時間がかかる。図書館の職員の負担を減らす、論文検索をしやすくする学生の体験を少しでも向上させる",
+        "users": "学生や教員、卒業生",
+        "priorities": {
+          "search": "高",
+          "login": "低",
+          "publicScope": "中",
+          "fullText": "低",
+          "paper": "高"
+        },
+        "notes": {
+          "paper": "負担増"
+        },
+        "risks": "ログイン機能、本文検索には別途費用と期間が必要、紙ベースからシステムを移行するのに追加の時間がかかる可能性がある。",
+        "submittedAt": 1796347791065
+      }
+    },
+    {
+      "t": 1796347791219,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 26,
+      "text": "（要件定義書を提出した）"
+    },
+    {
+      "t": 1796347791227,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 27,
+      "text": "受け取りました。では、会議室で山本さん・鈴木さん・田中さんに、この要件定義書を説明しましょう。それぞれの立場から気になる点を出してもらうので、あなたが答えてください。"
+    },
+    {
+      "t": 1796347791234,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "report",
+      "advancedTo": [],
+      "message": "受け取りました。では、会議室で山本さん・鈴木さん・田中さんに、この要件定義書を説明しましょう。それぞれの立場から気になる点を出してもらうので、あなたが答えてください。"
+    },
+    {
+      "t": 1796347791636,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "deliverable_open",
+      "deliverableId": "jointMeeting"
+    },
+    {
+      "t": 1796347791639,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_start",
+      "points": [
+        {
+          "npcId": "client",
+          "pointId": "internalOnly"
+        },
+        {
+          "npcId": "staff",
+          "pointId": "paperWork"
+        },
+        {
+          "npcId": "engineer",
+          "pointId": "default"
+        }
+      ]
+    },
+    {
+      "t": 1796347792875,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_comment",
+      "npcId": "client",
+      "pointId": "internalOnly",
+      "text": "まずは学内限定で公開するんですね。卒業生にも使ってほしかったので、学外への公開をこの先どう考えているか知りたいです。",
+      "fallback": true
+    },
+    {
+      "t": 1796348037546,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_answer",
+      "npcId": "client",
+      "text": "今回は予算の制限上そうなりましたが、今後他の機会に実装ということになりそうです"
+    },
+    {
+      "t": 1796348042815,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_reaction",
+      "npcId": "client",
+      "text": "そうですね、予算の都合なら仕方ありませんね。ただ、卒業生からも使いたいという声は聞いているので、いつか学外からも使えるようになると本当に助かります。",
+      "fallback": false
+    },
+    {
+      "t": 1796348047670,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_comment",
+      "npcId": "staff",
+      "pointId": "paperWork",
+      "text": "紙の論文を電子化するなら、冊子を探して外注に出す準備は図書館でやることになりますよね。職員2名で兼務しているので、作業の段取りが気になります。",
+      "fallback": true
+    },
+    {
+      "t": 1796348168706,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_answer",
+      "npcId": "staff",
+      "text": "それについてシステムの実装運用テストと同時並行して進めていただきたく思います。人手についてなどはまだ検討できていません。すみません"
+    },
+    {
+      "t": 1796348211717,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_reaction",
+      "npcId": "staff",
+      "text": "テストと並行して進めると言われても、人手が足りない状態でどうやって段取りをつければいいのか具体的に分かっていません。もう少し私たちの作業負担が減るような現実的な進め方を教えてもらえないでしょうか。",
+      "fallback": false
+    },
+    {
+      "t": 1796348254406,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_comment",
+      "npcId": "engineer",
+      "pointId": "default",
+      "text": "このスケジュールなら、3月15日ごろに終わる見込みで、4月1日の運用開始に間に合いますね。ただ、足した見積もりなので、どこかが遅れたときにどうするかは決めておきたいです。",
+      "fallback": true
+    },
+    {
+      "t": 1796348331141,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_answer",
+      "npcId": "engineer",
+      "text": "そこは後ろ倒しになってしまうかなと思います。ただしシステムの移行は同時並行してできるのでそこは臨時のバイトやボランティアを雇うなどして行なっていただけないでしょうか"
+    },
+    {
+      "t": 1796348335944,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_reaction",
+      "npcId": "engineer",
+      "text": "後ろ倒しになる可能性があることを認めてくれたのは分かりますが、バイトやボランティアを雇う運用面の話は私ではなく図書館側で調整してもらう話になります。スケジュールが遅れたときに対応できる予備日をどれくらい確保するかという技術的な計画をもっと詰めておきたいですね。",
+      "fallback": false
+    },
+    {
+      "t": 1796348335949,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "ending",
+      "endingId": "good",
+      "problems": []
+    },
+    {
+      "t": 1796348335957,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "joint_meeting_end"
+    },
+    {
+      "t": 1796348335962,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "player",
+      "index": 28,
+      "text": "（合同会議で、関係者に要件定義書を説明した）"
+    },
+    {
+      "t": 1796348335967,
+      "attempt": 5,
+      "phaseId": "policy",
+      "type": "message",
+      "npcId": "manager",
+      "speaker": "npc",
+      "index": 29,
+      "text": "予算と期間に収まり、山本さんと鈴木さん、両方の事情をふまえた内容になっていますね。今日の会議で出た点を反映して、正式な合意に進みましょう。お疲れさまでした。"
+    }
+  ]
+}

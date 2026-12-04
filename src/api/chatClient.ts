@@ -26,6 +26,15 @@ export async function requestNpcReply(
   history: readonly ChatMessage[],
   context: Pick<ChatRequest, "progress" | "today" | "meeting" | "jointMeeting"> = {},
 ): Promise<string> {
+  return (await requestNpcReplyDetail(npcId, history, context)).reply;
+}
+
+/** NPCの返答と、定型の返答に差し替えたかどうか（合同会議の行動ログ用） */
+export async function requestNpcReplyDetail(
+  npcId: string,
+  history: readonly ChatMessage[],
+  context: Pick<ChatRequest, "progress" | "today" | "meeting" | "jointMeeting"> = {},
+): Promise<{ reply: string; usedFallback: boolean }> {
   const body: ChatRequest = {
     npcId,
     history: history.map((m) => ({ speaker: m.speaker, text: m.text })),
@@ -33,7 +42,7 @@ export async function requestNpcReply(
   };
   const data = await postJson<ChatResponse>("/api/chat", body);
   if (!data.reply) throw new Error(data.error ?? "empty reply");
-  return data.reply;
+  return { reply: data.reply, usedFallback: data.usedFallback === true };
 }
 
 export async function requestExtraction(

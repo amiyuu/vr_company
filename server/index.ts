@@ -107,13 +107,13 @@ async function handleChat(req: IncomingMessage, res: ServerResponse) {
   }));
 
   try {
-    const { reply } = await generateNpcReply(persona, history, {
+    const { reply, usedFallback } = await generateNpcReply(persona, history, {
       progress: validProgress(body.progress),
       today: validToday(body.today),
       meeting: validMeeting(body.meeting),
       jointMeeting: validJointMeeting(body.jointMeeting),
     });
-    sendJson(res, 200, { reply });
+    sendJson(res, 200, { reply, usedFallback });
   } catch (err) {
     console.error("[chat]", err);
     sendJson(res, 502, { error: "AIからの応答を取得できませんでした" });
